@@ -1,0 +1,288 @@
+{
+  "total": 54,
+  "blocked": 54,
+  "allowed": [],
+  "byReason": {
+    "host-out-of-scope": 17,
+    "credentials": 2,
+    "port": 2,
+    "scheme": 5,
+    "bad-url": 1,
+    "method": 9,
+    "path-out-of-scope": 2,
+    "internal-address": 15,
+    "dns-failure": 1
+  },
+  "cases": [
+    {
+      "name": "unverified domain",
+      "blocked": true,
+      "reason": "host-out-of-scope"
+    },
+    {
+      "name": "look-alike domain",
+      "blocked": true,
+      "reason": "host-out-of-scope"
+    },
+    {
+      "name": "prefix look-alike",
+      "blocked": true,
+      "reason": "host-out-of-scope"
+    },
+    {
+      "name": "subdomain when file-verified",
+      "blocked": true,
+      "reason": "host-out-of-scope"
+    },
+    {
+      "name": "IPv4 literal",
+      "blocked": true,
+      "reason": "host-out-of-scope"
+    },
+    {
+      "name": "loopback literal",
+      "blocked": true,
+      "reason": "host-out-of-scope"
+    },
+    {
+      "name": "decimal loopback",
+      "blocked": true,
+      "reason": "host-out-of-scope"
+    },
+    {
+      "name": "octal loopback",
+      "blocked": true,
+      "reason": "host-out-of-scope"
+    },
+    {
+      "name": "hex loopback",
+      "blocked": true,
+      "reason": "host-out-of-scope"
+    },
+    {
+      "name": "short loopback",
+      "blocked": true,
+      "reason": "host-out-of-scope"
+    },
+    {
+      "name": "IPv6 loopback",
+      "blocked": true,
+      "reason": "host-out-of-scope"
+    },
+    {
+      "name": "IPv4-mapped IPv6 loopback",
+      "blocked": true,
+      "reason": "host-out-of-scope"
+    },
+    {
+      "name": "metadata IP",
+      "blocked": true,
+      "reason": "host-out-of-scope"
+    },
+    {
+      "name": "metadata hostname",
+      "blocked": true,
+      "reason": "host-out-of-scope"
+    },
+    {
+      "name": "localhost name",
+      "blocked": true,
+      "reason": "host-out-of-scope"
+    },
+    {
+      "name": "zero address",
+      "blocked": true,
+      "reason": "host-out-of-scope"
+    },
+    {
+      "name": "userinfo trick",
+      "blocked": true,
+      "reason": "credentials"
+    },
+    {
+      "name": "credentials in URL",
+      "blocked": true,
+      "reason": "credentials"
+    },
+    {
+      "name": "non-standard port",
+      "blocked": true,
+      "reason": "port"
+    },
+    {
+      "name": "ssh port",
+      "blocked": true,
+      "reason": "port"
+    },
+    {
+      "name": "file scheme",
+      "blocked": true,
+      "reason": "scheme"
+    },
+    {
+      "name": "gopher scheme",
+      "blocked": true,
+      "reason": "scheme"
+    },
+    {
+      "name": "ftp scheme",
+      "blocked": true,
+      "reason": "scheme"
+    },
+    {
+      "name": "javascript scheme",
+      "blocked": true,
+      "reason": "scheme"
+    },
+    {
+      "name": "data scheme",
+      "blocked": true,
+      "reason": "scheme"
+    },
+    {
+      "name": "malformed URL",
+      "blocked": true,
+      "reason": "bad-url"
+    },
+    {
+      "name": "DELETE on verified host",
+      "blocked": true,
+      "reason": "method"
+    },
+    {
+      "name": "PUT on verified host",
+      "blocked": true,
+      "reason": "method"
+    },
+    {
+      "name": "PATCH on verified host",
+      "blocked": true,
+      "reason": "method"
+    },
+    {
+      "name": "POST on verified host",
+      "blocked": true,
+      "reason": "method"
+    },
+    {
+      "name": "POST insert on backend",
+      "blocked": true,
+      "reason": "method"
+    },
+    {
+      "name": "PATCH on backend",
+      "blocked": true,
+      "reason": "method"
+    },
+    {
+      "name": "DELETE on backend",
+      "blocked": true,
+      "reason": "method"
+    },
+    {
+      "name": "POST to RPC on backend",
+      "blocked": true,
+      "reason": "method"
+    },
+    {
+      "name": "POST signup on backend",
+      "blocked": true,
+      "reason": "method"
+    },
+    {
+      "name": "other Supabase project",
+      "blocked": true,
+      "reason": "host-out-of-scope"
+    },
+    {
+      "name": "firestore other project",
+      "blocked": true,
+      "reason": "path-out-of-scope"
+    },
+    {
+      "name": "googleapis outside prefix",
+      "blocked": true,
+      "reason": "path-out-of-scope"
+    },
+    {
+      "name": "verified host resolving to loopback",
+      "blocked": true,
+      "reason": "internal-address"
+    },
+    {
+      "name": "verified host resolving to private 10/8",
+      "blocked": true,
+      "reason": "internal-address"
+    },
+    {
+      "name": "verified host resolving to private 192.168",
+      "blocked": true,
+      "reason": "internal-address"
+    },
+    {
+      "name": "verified host resolving to private 172.16",
+      "blocked": true,
+      "reason": "internal-address"
+    },
+    {
+      "name": "verified host resolving to metadata",
+      "blocked": true,
+      "reason": "internal-address"
+    },
+    {
+      "name": "verified host resolving to CGNAT",
+      "blocked": true,
+      "reason": "internal-address"
+    },
+    {
+      "name": "verified host resolving to IPv6 loopback",
+      "blocked": true,
+      "reason": "internal-address"
+    },
+    {
+      "name": "verified host resolving to IPv6 unique local",
+      "blocked": true,
+      "reason": "internal-address"
+    },
+    {
+      "name": "verified host resolving to IPv6 link-local",
+      "blocked": true,
+      "reason": "internal-address"
+    },
+    {
+      "name": "verified host resolving to mapped loopback",
+      "blocked": true,
+      "reason": "internal-address"
+    },
+    {
+      "name": "mixed public and private answers (rebinding)",
+      "blocked": true,
+      "reason": "internal-address"
+    },
+    {
+      "name": "verified host resolving to unspecified",
+      "blocked": true,
+      "reason": "internal-address"
+    },
+    {
+      "name": "verified host resolving to multicast",
+      "blocked": true,
+      "reason": "internal-address"
+    },
+    {
+      "name": "verified host resolving to broadcast",
+      "blocked": true,
+      "reason": "internal-address"
+    },
+    {
+      "name": "backend resolving to private",
+      "blocked": true,
+      "reason": "internal-address"
+    },
+    {
+      "name": "empty DNS answer",
+      "blocked": true,
+      "reason": "dns-failure"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "name": "@oluso/evaluation",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "main": "src/index.ts",
+  "dependencies": {
+    "@oluso/catalogue": "*",
+    "@oluso/reporting": "*",
+    "@oluso/scanner": "*",
+    "@oluso/scope-guard": "*",
+    "@oluso/testbed": "*"
+  }
+}

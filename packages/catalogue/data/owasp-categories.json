@@ -1,0 +1,26 @@
+[
+  {
+    "id": "A01:2025",
+    "name": "Broken Access Control",
+    "url": "https://top10.owasp.org/2025/A01_2025-Broken_Access_Control/",
+    "relevantCwes": ["CWE-200", "CWE-285", "CWE-359", "CWE-538", "CWE-540", "CWE-552", "CWE-639", "CWE-862", "CWE-863"]
+  },
+  {
+    "id": "A02:2025",
+    "name": "Security Misconfiguration",
+    "url": "https://top10.owasp.org/2025/A02_2025-Security_Misconfiguration/",
+    "relevantCwes": ["CWE-614", "CWE-942", "CWE-1004"]
+  },
+  {
+    "id": "A07:2025",
+    "name": "Authentication Failures",
+    "url": "https://top10.owasp.org/2025/A07_2025-Authentication_Failures/",
+    "relevantCwes": ["CWE-259", "CWE-798"]
+  },
+  {
+    "id": "A10:2025",
+    "name": "Mishandling of Exceptional Conditions",
+    "url": "https://top10.owasp.org/2025/A10_2025-Mishandling_of_Exceptional_Conditions/",
+    "relevantCwes": ["CWE-209"]
+  }
+]

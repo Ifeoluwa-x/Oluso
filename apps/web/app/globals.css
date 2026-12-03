@@ -1,0 +1,55 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Instrument Sans", system-ui, sans-serif;
+  --font-serif: "Cormorant Garamond", Georgia, serif;
+  --font-mono: "JetBrains Mono", ui-monospace, monospace;
+  --color-canvas: #f7f7f5;
+  --color-surface: #ffffff;
+  --color-line: #e4e4e7;
+  --color-line-soft: #f4f4f5;
+  --color-field: #d4d4d8;
+  --color-ink: #18181b;
+  --color-soft: #52525b;
+  --color-faint: #71717a;
+  --color-brand: #0f5132;
+  --color-brand-dark: #0a3622;
+  --color-brand-soft: #e8f1ec;
+  --color-brand-tint: #f3f8f5;
+  --color-ok: #198754;
+  --color-wait: #8a4b00;
+  --color-wait-dot: #d97706;
+  --color-crit-bg: #ffe4e6;
+  --color-crit: #9f1239;
+  --color-high-bg: #ffedd5;
+  --color-high: #9a3412;
+  --color-med-bg: #fef9c3;
+  --color-med: #854d0e;
+  --color-low-bg: #e0f2fe;
+  --color-low: #075985;
+}
+
+body {
+  background: var(--color-canvas);
+  color: var(--color-ink);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+  -webkit-tap-highlight-color: transparent;
+}
+
+a {
+  color: var(--color-brand);
+}
+
+a:hover {
+  color: var(--color-brand-dark);
+}
+
+:focus-visible {
+  outline: 2px solid var(--color-brand);
+  outline-offset: 2px;
+}
+
+.font-serif {
+  font-variant-numeric: lining-nums;
+}

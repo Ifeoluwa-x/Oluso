@@ -1,0 +1,11 @@
+{
+  "name": "@oluso/scope-guard",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "main": "src/index.ts",
+  "dependencies": {
+    "ipaddr.js": "^2.5.0",
+    "undici": "^8.13.1"
+  }
+}

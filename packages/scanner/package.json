@@ -1,0 +1,15 @@
+{
+  "name": "@oluso/scanner",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "main": "src/index.ts",
+  "dependencies": {
+    "@oluso/catalogue": "*",
+    "@oluso/scope-guard": "*",
+    "playwright-core": "^1.65.1"
+  },
+  "devDependencies": {
+    "@oluso/testbed": "*"
+  }
+}

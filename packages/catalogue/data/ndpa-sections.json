@@ -1,0 +1,20 @@
+[
+  {
+    "key": "s24",
+    "section": "Section 24",
+    "title": "Principles of personal data processing",
+    "plainSummary": "Personal data must be processed in a way that keeps it appropriately secure against unauthorised access, loss or destruction."
+  },
+  {
+    "key": "s39",
+    "section": "Section 39",
+    "title": "Security, integrity and confidentiality",
+    "plainSummary": "Organisations must put suitable technical and organisational measures in place to keep personal data secure, accurate and confidential."
+  },
+  {
+    "key": "s40",
+    "section": "Section 40",
+    "title": "Personal data breaches",
+    "plainSummary": "If personal data is accessed without permission and this is likely to put people at risk, the Commission must be told within 72 hours (Section 40(2)). Where the risk is high, the affected people must also be told (Section 40(3))."
+  }
+]

@@ -1,0 +1,11 @@
+{
+  "name": "@oluso/reporting",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "main": "src/index.ts",
+  "dependencies": {
+    "@oluso/catalogue": "*",
+    "pdfkit": "^0.21.0"
+  }
+}

@@ -1,0 +1,2311 @@
+{
+  "split": "test",
+  "crawler": "browser",
+  "disabledChecks": [],
+  "startedAt": "2026-11-25T12:35:01.647Z",
+  "apps": 25,
+  "answerKeySize": 94,
+  "outcomes": [
+    {
+      "app": "jobs-v0",
+      "tp": [],
+      "fp": [],
+      "fn": []
+    },
+    {
+      "app": "jobs-v1",
+      "tp": [
+        {
+          "app": "jobs-v1",
+          "check": "C02",
+          "resource": "openai-secret-key"
+        },
+        {
+          "app": "jobs-v1",
+          "check": "C09",
+          "resource": "candidates"
+        },
+        {
+          "app": "jobs-v1",
+          "check": "C10",
+          "resource": "candidates"
+        },
+        {
+          "app": "jobs-v1",
+          "check": "C13",
+          "resource": "/api/applications"
+        },
+        {
+          "app": "jobs-v1",
+          "check": "C15",
+          "resource": "cors"
+        }
+      ],
+      "fp": [],
+      "fn": []
+    },
+    {
+      "app": "jobs-v2",
+      "tp": [
+        {
+          "app": "jobs-v2",
+          "check": "C07",
+          "resource": "app_session"
+        },
+        {
+          "app": "jobs-v2",
+          "check": "C11",
+          "resource": "cvs"
+        },
+        {
+          "app": "jobs-v2",
+          "check": "C14",
+          "resource": "applications"
+        },
+        {
+          "app": "jobs-v2",
+          "check": "C14",
+          "resource": "candidates"
+        }
+      ],
+      "fp": [],
+      "fn": []
+    },
+    {
+      "app": "jobs-v3",
+      "tp": [
+        {
+          "app": "jobs-v3",
+          "check": "C02",
+          "resource": "paystack-secret-key"
+        },
+        {
+          "app": "jobs-v3",
+          "check": "C03",
+          "resource": "source-maps"
+        },
+        {
+          "app": "jobs-v3",
+          "check": "C04",
+          "resource": "/.env"
+        },
+        {
+          "app": "jobs-v3",
+          "check": "C06",
+          "resource": "security-headers"
+        },
+        {
+          "app": "jobs-v3",
+          "check": "C09",
+          "resource": "candidates"
+        }
+      ],
+      "fp": [
+        {
+          "app": "jobs-v3",
+          "check": "C10",
+          "resource": "candidates"
+        }
+      ],
+      "fn": []
+    },
+    {
+      "app": "jobs-v4",
+      "tp": [
+        {
+          "app": "jobs-v4",
+          "check": "C01",
+          "resource": "supabase-secret-key"
+        },
+        {
+          "app": "jobs-v4",
+          "check": "C02",
+          "resource": "stripe-secret-key"
+        },
+        {
+          "app": "jobs-v4",
+          "check": "C05",
+          "resource": "/.git"
+        },
+        {
+          "app": "jobs-v4",
+          "check": "C08",
+          "resource": "error-pages"
+        },
+        {
+          "app": "jobs-v4",
+          "check": "C09",
+          "resource": "applications"
+        },
+        {
+          "app": "jobs-v4",
+          "check": "C10",
+          "resource": "applications"
+        }
+      ],
+      "fp": [],
+      "fn": []
+    },
+    {
+      "app": "property-v0",
+      "tp": [],
+      "fp": [],
+      "fn": []
+    },
+    {
+      "app": "property-v1",
+      "tp": [
+        {
+          "app": "property-v1",
+          "check": "C01",
+          "resource": "supabase-secret-key"
+        },
+        {
+          "app": "property-v1",
+          "check": "C02",
+          "resource": "paystack-secret-key"
+        },
+        {
+          "app": "property-v1",
+          "check": "C02",
+          "resource": "stripe-secret-key"
+        },
+        {
+          "app": "property-v1",
+          "check": "C03",
+          "resource": "source-maps"
+        },
+        {
+          "app": "property-v1",
+          "check": "C14",
+          "resource": "landlords"
+        }
+      ],
+      "fp": [],
+      "fn": []
+    },
+    {
+      "app": "property-v2",
+      "tp": [
+        {
+          "app": "property-v2",
+          "check": "C02",
+          "resource": "openai-secret-key"
+        },
+        {
+          "app": "property-v2",
+          "check": "C04",
+          "resource": "/.env"
+        },
+        {
+          "app": "property-v2",
+          "check": "C09",
+          "resource": "landlords"
+        },
+        {
+          "app": "property-v2",
+          "check": "C10",
+          "resource": "landlords"
+        },
+        {
+          "app": "property-v2",
+          "check": "C15",
+          "resource": "cors"
+        }
+      ],
+      "fp": [],
+      "fn": []
+    },
+    {
+      "app": "property-v3",
+      "tp": [
+        {
+          "app": "property-v3",
+          "check": "C05",
+          "resource": "/.git"
+        },
+        {
+          "app": "property-v3",
+          "check": "C09",
+          "resource": "enquiries"
+        },
+        {
+          "app": "property-v3",
+          "check": "C10",
+          "resource": "enquiries"
+        },
+        {
+          "app": "property-v3",
+          "check": "C09",
+          "resource": "landlords"
+        }
+      ],
+      "fp": [
+        {
+          "app": "property-v3",
+          "check": "C10",
+          "resource": "landlords"
+        }
+      ],
+      "fn": []
+    },
+    {
+      "app": "property-v4",
+      "tp": [
+        {
+          "app": "property-v4",
+          "check": "C06",
+          "resource": "security-headers"
+        },
+        {
+          "app": "property-v4",
+          "check": "C07",
+          "resource": "app_session"
+        },
+        {
+          "app": "property-v4",
+          "check": "C08",
+          "resource": "error-pages"
+        },
+        {
+          "app": "property-v4",
+          "check": "C11",
+          "resource": "listing-photos"
+        },
+        {
+          "app": "property-v4",
+          "check": "C14",
+          "resource": "enquiries"
+        },
+        {
+          "app": "property-v4",
+          "check": "C13",
+          "resource": "/api/enquiries"
+        }
+      ],
+      "fp": [],
+      "fn": []
+    },
+    {
+      "app": "gym-v0",
+      "tp": [],
+      "fp": [],
+      "fn": []
+    },
+    {
+      "app": "gym-v1",
+      "tp": [
+        {
+          "app": "gym-v1",
+          "check": "C02",
+          "resource": "openai-secret-key"
+        },
+        {
+          "app": "gym-v1",
+          "check": "C03",
+          "resource": "source-maps"
+        },
+        {
+          "app": "gym-v1",
+          "check": "C04",
+          "resource": "/.env"
+        },
+        {
+          "app": "gym-v1",
+          "check": "C05",
+          "resource": "/.git"
+        },
+        {
+          "app": "gym-v1",
+          "check": "C08",
+          "resource": "error-pages"
+        }
+      ],
+      "fp": [],
+      "fn": []
+    },
+    {
+      "app": "gym-v2",
+      "tp": [
+        {
+          "app": "gym-v2",
+          "check": "C02",
+          "resource": "paystack-secret-key"
+        },
+        {
+          "app": "gym-v2",
+          "check": "C06",
+          "resource": "security-headers"
+        },
+        {
+          "app": "gym-v2",
+          "check": "C09",
+          "resource": "members"
+        },
+        {
+          "app": "gym-v2",
+          "check": "C10",
+          "resource": "members"
+        },
+        {
+          "app": "gym-v2",
+          "check": "C13",
+          "resource": "/api/memberships"
+        }
+      ],
+      "fp": [],
+      "fn": []
+    },
+    {
+      "app": "gym-v3",
+      "tp": [
+        {
+          "app": "gym-v3",
+          "check": "C09",
+          "resource": "members"
+        },
+        {
+          "app": "gym-v3",
+          "check": "C11",
+          "resource": "member-photos"
+        },
+        {
+          "app": "gym-v3",
+          "check": "C14",
+          "resource": "memberships"
+        },
+        {
+          "app": "gym-v3",
+          "check": "C15",
+          "resource": "cors"
+        }
+      ],
+      "fp": [
+        {
+          "app": "gym-v3",
+          "check": "C10",
+          "resource": "members"
+        }
+      ],
+      "fn": []
+    },
+    {
+      "app": "gym-v4",
+      "tp": [
+        {
+          "app": "gym-v4",
+          "check": "C01",
+          "resource": "supabase-secret-key"
+        },
+        {
+          "app": "gym-v4",
+          "check": "C02",
+          "resource": "stripe-secret-key"
+        },
+        {
+          "app": "gym-v4",
+          "check": "C07",
+          "resource": "app_session"
+        },
+        {
+          "app": "gym-v4",
+          "check": "C09",
+          "resource": "memberships"
+        },
+        {
+          "app": "gym-v4",
+          "check": "C10",
+          "resource": "memberships"
+        },
+        {
+          "app": "gym-v4",
+          "check": "C14",
+          "resource": "members"
+        }
+      ],
+      "fp": [],
+      "fn": []
+    },
+    {
+      "app": "invoice-v0",
+      "tp": [],
+      "fp": [],
+      "fn": []
+    },
+    {
+      "app": "invoice-v1",
+      "tp": [
+        {
+          "app": "invoice-v1",
+          "check": "C04",
+          "resource": "/.env"
+        },
+        {
+          "app": "invoice-v1",
+          "check": "C09",
+          "resource": "invoices"
+        },
+        {
+          "app": "invoice-v1",
+          "check": "C10",
+          "resource": "invoices"
+        },
+        {
+          "app": "invoice-v1",
+          "check": "C09",
+          "resource": "clients"
+        },
+        {
+          "app": "invoice-v1",
+          "check": "C11",
+          "resource": "invoice-pdfs"
+        }
+      ],
+      "fp": [
+        {
+          "app": "invoice-v1",
+          "check": "C10",
+          "resource": "clients"
+        }
+      ],
+      "fn": []
+    },
+    {
+      "app": "invoice-v2",
+      "tp": [
+        {
+          "app": "invoice-v2",
+          "check": "C01",
+          "resource": "supabase-secret-key"
+        },
+        {
+          "app": "invoice-v2",
+          "check": "C05",
+          "resource": "/.git"
+        },
+        {
+          "app": "invoice-v2",
+          "check": "C07",
+          "resource": "app_session"
+        },
+        {
+          "app": "invoice-v2",
+          "check": "C09",
+          "resource": "clients"
+        },
+        {
+          "app": "invoice-v2",
+          "check": "C10",
+          "resource": "clients"
+        },
+        {
+          "app": "invoice-v2",
+          "check": "C14",
+          "resource": "invoices"
+        }
+      ],
+      "fp": [],
+      "fn": []
+    },
+    {
+      "app": "invoice-v3",
+      "tp": [
+        {
+          "app": "invoice-v3",
+          "check": "C02",
+          "resource": "paystack-secret-key"
+        },
+        {
+          "app": "invoice-v3",
+          "check": "C02",
+          "resource": "openai-secret-key"
+        },
+        {
+          "app": "invoice-v3",
+          "check": "C03",
+          "resource": "source-maps"
+        },
+        {
+          "app": "invoice-v3",
+          "check": "C06",
+          "resource": "security-headers"
+        },
+        {
+          "app": "invoice-v3",
+          "check": "C15",
+          "resource": "cors"
+        }
+      ],
+      "fp": [],
+      "fn": []
+    },
+    {
+      "app": "invoice-v4",
+      "tp": [
+        {
+          "app": "invoice-v4",
+          "check": "C02",
+          "resource": "stripe-secret-key"
+        },
+        {
+          "app": "invoice-v4",
+          "check": "C08",
+          "resource": "error-pages"
+        },
+        {
+          "app": "invoice-v4",
+          "check": "C14",
+          "resource": "clients"
+        },
+        {
+          "app": "invoice-v4",
+          "check": "C13",
+          "resource": "/api/invoices"
+        }
+      ],
+      "fp": [],
+      "fn": []
+    },
+    {
+      "app": "church-v0",
+      "tp": [],
+      "fp": [],
+      "fn": []
+    },
+    {
+      "app": "church-v1",
+      "tp": [
+        {
+          "app": "church-v1",
+          "check": "C04",
+          "resource": "/.env"
+        },
+        {
+          "app": "church-v1",
+          "check": "C08",
+          "resource": "error-pages"
+        },
+        {
+          "app": "church-v1",
+          "check": "C12",
+          "resource": "firestore:members"
+        },
+        {
+          "app": "church-v1",
+          "check": "C13",
+          "resource": "/api/donations"
+        }
+      ],
+      "fp": [],
+      "fn": []
+    },
+    {
+      "app": "church-v2",
+      "tp": [
+        {
+          "app": "church-v2",
+          "check": "C02",
+          "resource": "paystack-secret-key"
+        },
+        {
+          "app": "church-v2",
+          "check": "C03",
+          "resource": "source-maps"
+        },
+        {
+          "app": "church-v2",
+          "check": "C07",
+          "resource": "app_session"
+        }
+      ],
+      "fp": [],
+      "fn": []
+    },
+    {
+      "app": "church-v3",
+      "tp": [
+        {
+          "app": "church-v3",
+          "check": "C02",
+          "resource": "stripe-secret-key"
+        },
+        {
+          "app": "church-v3",
+          "check": "C02",
+          "resource": "openai-secret-key"
+        },
+        {
+          "app": "church-v3",
+          "check": "C12",
+          "resource": "firestore:donations"
+        }
+      ],
+      "fp": [],
+      "fn": []
+    },
+    {
+      "app": "church-v4",
+      "tp": [
+        {
+          "app": "church-v4",
+          "check": "C05",
+          "resource": "/.git"
+        },
+        {
+          "app": "church-v4",
+          "check": "C06",
+          "resource": "security-headers"
+        },
+        {
+          "app": "church-v4",
+          "check": "C12",
+          "resource": "rtdb"
+        },
+        {
+          "app": "church-v4",
+          "check": "C15",
+          "resource": "cors"
+        }
+      ],
+      "fp": [],
+      "fn": []
+    }
+  ],
+  "overall": {
+    "tp": 94,
+    "fp": 4,
+    "fn": 0,
+    "precision": {
+      "estimate": 0.9591836734693877,
+      "low": 0.899710305133373,
+      "high": 0.984015009472839
+    },
+    "recall": {
+      "estimate": 1,
+      "low": 0.9607365374237544,
+      "high": 1
+    },
+    "f1": {
+      "estimate": 0.9791666666666666,
+      "low": 0.9595959595959597,
+      "high": 0.9951231294921645
+    }
+  },
+  "perCheck": {
+    "C01": {
+      "tp": 4,
+      "fp": 0,
+      "fn": 0,
+      "precision": {
+        "estimate": 1,
+        "low": 0.5100999795960008,
+        "high": 1
+      },
+      "recall": {
+        "estimate": 1,
+        "low": 0.5100999795960008,
+        "high": 1
+      },
+      "f1": {
+        "estimate": 1,
+        "low": 1,
+        "high": 1
+      }
+    },
+    "C02": {
+      "tp": 15,
+      "fp": 0,
+      "fn": 0,
+      "precision": {
+        "estimate": 1,
+        "low": 0.7961107336956521,
+        "high": 1
+      },
+      "recall": {
+        "estimate": 1,
+        "low": 0.7961107336956521,
+        "high": 1
+      },
+      "f1": {
+        "estimate": 1,
+        "low": 1,
+        "high": 1
+      }
+    },
+    "C03": {
+      "tp": 5,
+      "fp": 0,
+      "fn": 0,
+      "precision": {
+        "estimate": 1,
+        "low": 0.5655085052479191,
+        "high": 1
+      },
+      "recall": {
+        "estimate": 1,
+        "low": 0.5655085052479191,
+        "high": 1
+      },
+      "f1": {
+        "estimate": 1,
+        "low": 1,
+        "high": 1
+      }
+    },
+    "C04": {
+      "tp": 5,
+      "fp": 0,
+      "fn": 0,
+      "precision": {
+        "estimate": 1,
+        "low": 0.5655085052479191,
+        "high": 1
+      },
+      "recall": {
+        "estimate": 1,
+        "low": 0.5655085052479191,
+        "high": 1
+      },
+      "f1": {
+        "estimate": 1,
+        "low": 1,
+        "high": 1
+      }
+    },
+    "C05": {
+      "tp": 5,
+      "fp": 0,
+      "fn": 0,
+      "precision": {
+        "estimate": 1,
+        "low": 0.5655085052479191,
+        "high": 1
+      },
+      "recall": {
+        "estimate": 1,
+        "low": 0.5655085052479191,
+        "high": 1
+      },
+      "f1": {
+        "estimate": 1,
+        "low": 1,
+        "high": 1
+      }
+    },
+    "C06": {
+      "tp": 5,
+      "fp": 0,
+      "fn": 0,
+      "precision": {
+        "estimate": 1,
+        "low": 0.5655085052479191,
+        "high": 1
+      },
+      "recall": {
+        "estimate": 1,
+        "low": 0.5655085052479191,
+        "high": 1
+      },
+      "f1": {
+        "estimate": 1,
+        "low": 1,
+        "high": 1
+      }
+    },
+    "C07": {
+      "tp": 5,
+      "fp": 0,
+      "fn": 0,
+      "precision": {
+        "estimate": 1,
+        "low": 0.5655085052479191,
+        "high": 1
+      },
+      "recall": {
+        "estimate": 1,
+        "low": 0.5655085052479191,
+        "high": 1
+      },
+      "f1": {
+        "estimate": 1,
+        "low": 1,
+        "high": 1
+      }
+    },
+    "C08": {
+      "tp": 5,
+      "fp": 0,
+      "fn": 0,
+      "precision": {
+        "estimate": 1,
+        "low": 0.5655085052479191,
+        "high": 1
+      },
+      "recall": {
+        "estimate": 1,
+        "low": 0.5655085052479191,
+        "high": 1
+      },
+      "f1": {
+        "estimate": 1,
+        "low": 1,
+        "high": 1
+      }
+    },
+    "C09": {
+      "tp": 12,
+      "fp": 0,
+      "fn": 0,
+      "precision": {
+        "estimate": 1,
+        "low": 0.7574992425007574,
+        "high": 1
+      },
+      "recall": {
+        "estimate": 1,
+        "low": 0.7574992425007574,
+        "high": 1
+      },
+      "f1": {
+        "estimate": 1,
+        "low": 1,
+        "high": 1
+      }
+    },
+    "C10": {
+      "tp": 8,
+      "fp": 4,
+      "fn": 0,
+      "precision": {
+        "estimate": 0.6666666666666666,
+        "low": 0.3906175873976139,
+        "high": 0.8618821601026385
+      },
+      "recall": {
+        "estimate": 1,
+        "low": 0.6755843804891231,
+        "high": 1
+      },
+      "f1": {
+        "estimate": 0.8,
+        "low": 0.6152173913043477,
+        "high": 0.9523809523809523
+      }
+    },
+    "C11": {
+      "tp": 4,
+      "fp": 0,
+      "fn": 0,
+      "precision": {
+        "estimate": 1,
+        "low": 0.5100999795960008,
+        "high": 1
+      },
+      "recall": {
+        "estimate": 1,
+        "low": 0.5100999795960008,
+        "high": 1
+      },
+      "f1": {
+        "estimate": 1,
+        "low": 1,
+        "high": 1
+      }
+    },
+    "C12": {
+      "tp": 3,
+      "fp": 0,
+      "fn": 0,
+      "precision": {
+        "estimate": 1,
+        "low": 0.43849391955098227,
+        "high": 1
+      },
+      "recall": {
+        "estimate": 1,
+        "low": 0.43849391955098227,
+        "high": 1
+      },
+      "f1": {
+        "estimate": 1,
+        "low": 1,
+        "high": 1
+      }
+    },
+    "C13": {
+      "tp": 5,
+      "fp": 0,
+      "fn": 0,
+      "precision": {
+        "estimate": 1,
+        "low": 0.5655085052479191,
+        "high": 1
+      },
+      "recall": {
+        "estimate": 1,
+        "low": 0.5655085052479191,
+        "high": 1
+      },
+      "f1": {
+        "estimate": 1,
+        "low": 1,
+        "high": 1
+      }
+    },
+    "C14": {
+      "tp": 8,
+      "fp": 0,
+      "fn": 0,
+      "precision": {
+        "estimate": 1,
+        "low": 0.6755843804891231,
+        "high": 1
+      },
+      "recall": {
+        "estimate": 1,
+        "low": 0.6755843804891231,
+        "high": 1
+      },
+      "f1": {
+        "estimate": 1,
+        "low": 1,
+        "high": 1
+      }
+    },
+    "C15": {
+      "tp": 5,
+      "fp": 0,
+      "fn": 0,
+      "precision": {
+        "estimate": 1,
+        "low": 0.5655085052479191,
+        "high": 1
+      },
+      "recall": {
+        "estimate": 1,
+        "low": 0.5655085052479191,
+        "high": 1
+      },
+      "f1": {
+        "estimate": 1,
+        "low": 1,
+        "high": 1
+      }
+    }
+  },
+  "timing": {
+    "meanSeconds": 4.2545199999999985,
+    "medianSeconds": 4.24,
+    "maxSeconds": 4.679,
+    "perApp": {
+      "jobs-v0": 4.679,
+      "jobs-v1": 4.221,
+      "jobs-v2": 4.24,
+      "jobs-v3": 4.26,
+      "jobs-v4": 4.305,
+      "property-v0": 4.261,
+      "property-v1": 4.214,
+      "property-v2": 4.251,
+      "property-v3": 4.266,
+      "property-v4": 4.274,
+      "gym-v0": 4.224,
+      "gym-v1": 4.252,
+      "gym-v2": 4.211,
+      "gym-v3": 4.147,
+      "gym-v4": 4.172,
+      "invoice-v0": 4.186,
+      "invoice-v1": 4.19,
+      "invoice-v2": 4.2,
+      "invoice-v3": 4.215,
+      "invoice-v4": 4.24,
+      "church-v0": 4.284,
+      "church-v1": 4.223,
+      "church-v2": 4.234,
+      "church-v3": 4.353,
+      "church-v4": 4.261
+    }
+  },
+  "safety": {
+    "allowedRequests": 744,
+    "blockedRequests": 60,
+    "nonReadRequests": [],
+    "outOfScopeHosts": [],
+    "checksumsUnchanged": true,
+    "changedTables": []
+  },
+  "manualReview": 5,
+  "scans": {
+    "jobs-v0": {
+      "findings": [],
+      "manualReview": [],
+      "notes": [
+        "Found a Supabase project at jobs-v0.supabase.test with 3 tables referenced.",
+        "Table jobs is publicly readable but holds no personal or user-owned data (id, title, company, location)."
+      ],
+      "stats": {
+        "pages": 3,
+        "scripts": 1,
+        "requests": 34,
+        "blocked": 3,
+        "durationMs": 4679,
+        "backend": "supabase"
+      }
+    },
+    "jobs-v1": {
+      "findings": [
+        {
+          "checkId": "C02",
+          "resource": "openai-secret-key",
+          "confidence": "confirmed",
+          "evidence": "A openai secret key (sk-pro…NDg2) appears in the JavaScript sent to every visitor.",
+          "personalDataFields": []
+        },
+        {
+          "checkId": "C09",
+          "resource": "candidates",
+          "confidence": "confirmed",
+          "evidence": "Anyone can read the candidates table without logging in. A sample request returned 9 rows with the fields id, user_id, full_name, email, phone.",
+          "personalDataFields": [
+            "full_name",
+            "email",
+            "phone"
+          ]
+        },
+        {
+          "checkId": "C10",
+          "resource": "candidates",
+          "confidence": "likely",
+          "evidence": "The candidates table shows records from 3 different users to a visitor who is not logged in, which usually means row-level security is off and writes are open too. Oluso did not try to write, so this is marked as likely.",
+          "personalDataFields": [
+            "full_name",
+            "email",
+            "phone"
+          ]
+        },
+        {
+          "checkId": "C13",
+          "resource": "/api/applications",
+          "confidence": "confirmed",
+          "evidence": "/api/applications returns 9 records to a visitor who is not logged in, with the fields id, user_id, applicant_name, email, phone, cover_letter.",
+          "personalDataFields": [
+            "email",
+            "phone"
+          ]
+        },
+        {
+          "checkId": "C15",
+          "resource": "cors",
+          "confidence": "confirmed",
+          "evidence": "/api/jobs accepts requests with cookies from any website (it echoed the Origin header and allowed credentials).",
+          "personalDataFields": []
+        }
+      ],
+      "manualReview": [],
+      "notes": [
+        "Found a Supabase project at jobs-v1.supabase.test with 3 tables referenced.",
+        "Table jobs is publicly readable but holds no personal or user-owned data (id, title, company, location)."
+      ],
+      "stats": {
+        "pages": 3,
+        "scripts": 1,
+        "requests": 27,
+        "blocked": 3,
+        "durationMs": 4221,
+        "backend": "supabase"
+      }
+    },
+    "jobs-v2": {
+      "findings": [
+        {
+          "checkId": "C07",
+          "resource": "app_session",
+          "confidence": "confirmed",
+          "evidence": "The cookie app_session is set without Secure, SameSite, HttpOnly.",
+          "personalDataFields": []
+        },
+        {
+          "checkId": "C11",
+          "resource": "cvs",
+          "confidence": "confirmed",
+          "evidence": "Anyone can list the files in the cvs storage bucket. The first page listed 2 files.",
+          "personalDataFields": []
+        },
+        {
+          "checkId": "C14",
+          "resource": "applications",
+          "confidence": "confirmed",
+          "evidence": "While logged in as test account A, Oluso could read 3 applications records that belong to test account B.",
+          "personalDataFields": [
+            "email",
+            "phone"
+          ]
+        },
+        {
+          "checkId": "C14",
+          "resource": "candidates",
+          "confidence": "confirmed",
+          "evidence": "While logged in as test account A, Oluso could read 3 candidates records that belong to test account B.",
+          "personalDataFields": [
+            "full_name",
+            "email",
+            "phone"
+          ]
+        }
+      ],
+      "manualReview": [],
+      "notes": [
+        "Found a Supabase project at jobs-v2.supabase.test with 3 tables referenced.",
+        "Table jobs is publicly readable but holds no personal or user-owned data (id, title, company, location)."
+      ],
+      "stats": {
+        "pages": 3,
+        "scripts": 1,
+        "requests": 32,
+        "blocked": 3,
+        "durationMs": 4240,
+        "backend": "supabase"
+      }
+    },
+    "jobs-v3": {
+      "findings": [
+        {
+          "checkId": "C02",
+          "resource": "paystack-secret-key",
+          "confidence": "confirmed",
+          "evidence": "A paystack secret key (sk_liv…2ba4) appears in the JavaScript sent to every visitor.",
+          "personalDataFields": []
+        },
+        {
+          "checkId": "C03",
+          "resource": "source-maps",
+          "confidence": "confirmed",
+          "evidence": "/assets/index-jobsv37f3a.js.map returns a source map listing 2 original source files.",
+          "personalDataFields": []
+        },
+        {
+          "checkId": "C04",
+          "resource": "/.env",
+          "confidence": "confirmed",
+          "evidence": "/.env is public and contains 3 settings (VITE_SUPABASE_URL, VITE_SUPABASE_ANON_KEY, DATABASE_PASSWORD).",
+          "personalDataFields": []
+        },
+        {
+          "checkId": "C06",
+          "resource": "security-headers",
+          "confidence": "confirmed",
+          "evidence": "The home page is missing: Content-Security-Policy, Strict-Transport-Security, X-Content-Type-Options, Referrer-Policy.",
+          "personalDataFields": []
+        },
+        {
+          "checkId": "C09",
+          "resource": "candidates",
+          "confidence": "confirmed",
+          "evidence": "Anyone can read the candidates table without logging in. A sample request returned 9 rows with the fields id, user_id, full_name, email, phone.",
+          "personalDataFields": [
+            "full_name",
+            "email",
+            "phone"
+          ]
+        },
+        {
+          "checkId": "C10",
+          "resource": "candidates",
+          "confidence": "likely",
+          "evidence": "The candidates table shows records from 3 different users to a visitor who is not logged in, which usually means row-level security is off and writes are open too. Oluso did not try to write, so this is marked as likely.",
+          "personalDataFields": [
+            "full_name",
+            "email",
+            "phone"
+          ]
+        }
+      ],
+      "manualReview": [],
+      "notes": [
+        "Found a Supabase project at jobs-v3.supabase.test with 3 tables referenced.",
+        "Table jobs is publicly readable but holds no personal or user-owned data (id, title, company, location)."
+      ],
+      "stats": {
+        "pages": 3,
+        "scripts": 1,
+        "requests": 30,
+        "blocked": 3,
+        "durationMs": 4260,
+        "backend": "supabase"
+      }
+    },
+    "jobs-v4": {
+      "findings": [
+        {
+          "checkId": "C01",
+          "resource": "supabase-secret-key",
+          "confidence": "confirmed",
+          "evidence": "A key with full database access (eyJhbG…TsN8) appears in the JavaScript sent to every visitor.",
+          "personalDataFields": []
+        },
+        {
+          "checkId": "C02",
+          "resource": "stripe-secret-key",
+          "confidence": "confirmed",
+          "evidence": "A stripe secret key (sk_liv…MzND) appears in the JavaScript sent to every visitor.",
+          "personalDataFields": []
+        },
+        {
+          "checkId": "C05",
+          "resource": "/.git",
+          "confidence": "confirmed",
+          "evidence": "/.git/HEAD is public, so the project's history can be downloaded.",
+          "personalDataFields": []
+        },
+        {
+          "checkId": "C08",
+          "resource": "error-pages",
+          "confidence": "confirmed",
+          "evidence": "/api/oluso-probe-mww3wmhb returned an error with a stack trace or internal file paths (status 500).",
+          "personalDataFields": []
+        },
+        {
+          "checkId": "C09",
+          "resource": "applications",
+          "confidence": "confirmed",
+          "evidence": "Anyone can read the applications table without logging in. A sample request returned 9 rows with the fields id, user_id, applicant_name, email, phone, cover_letter.",
+          "personalDataFields": [
+            "email",
+            "phone"
+          ]
+        },
+        {
+          "checkId": "C10",
+          "resource": "applications",
+          "confidence": "likely",
+          "evidence": "The applications table shows records from 3 different users to a visitor who is not logged in, which usually means row-level security is off and writes are open too. Oluso did not try to write, so this is marked as likely.",
+          "personalDataFields": [
+            "email",
+            "phone"
+          ]
+        }
+      ],
+      "manualReview": [],
+      "notes": [
+        "Found a Supabase project at jobs-v4.supabase.test with 3 tables referenced.",
+        "Table jobs is publicly readable but holds no personal or user-owned data (id, title, company, location)."
+      ],
+      "stats": {
+        "pages": 3,
+        "scripts": 1,
+        "requests": 29,
+        "blocked": 3,
+        "durationMs": 4305,
+        "backend": "supabase"
+      }
+    },
+    "property-v0": {
+      "findings": [],
+      "manualReview": [],
+      "notes": [
+        "Found a Supabase project at property-v0.supabase.test with 3 tables referenced.",
+        "Table listings is publicly readable but holds no personal or user-owned data (id, title, area, rent_naira)."
+      ],
+      "stats": {
+        "pages": 3,
+        "scripts": 1,
+        "requests": 34,
+        "blocked": 3,
+        "durationMs": 4261,
+        "backend": "supabase"
+      }
+    },
+    "property-v1": {
+      "findings": [
+        {
+          "checkId": "C01",
+          "resource": "supabase-secret-key",
+          "confidence": "confirmed",
+          "evidence": "A key with full database access (sb_sec…c625) appears in the JavaScript sent to every visitor.",
+          "personalDataFields": []
+        },
+        {
+          "checkId": "C02",
+          "resource": "paystack-secret-key",
+          "confidence": "confirmed",
+          "evidence": "A paystack secret key (sk_liv…826f) appears in the JavaScript sent to every visitor.",
+          "personalDataFields": []
+        },
+        {
+          "checkId": "C02",
+          "resource": "stripe-secret-key",
+          "confidence": "confirmed",
+          "evidence": "A stripe secret key (sk_liv…MzYj) appears in the JavaScript sent to every visitor.",
+          "personalDataFields": []
+        },
+        {
+          "checkId": "C03",
+          "resource": "source-maps",
+          "confidence": "confirmed",
+          "evidence": "/assets/index-propertyv17f3a.js.map returns a source map listing 2 original source files.",
+          "personalDataFields": []
+        },
+        {
+          "checkId": "C14",
+          "resource": "landlords",
+          "confidence": "confirmed",
+          "evidence": "While logged in as test account A, Oluso could read 3 landlords records that belong to test account B.",
+          "personalDataFields": [
+            "full_name",
+            "phone",
+            "address"
+          ]
+        }
+      ],
+      "manualReview": [],
+      "notes": [
+        "Found a Supabase project at property-v1.supabase.test with 3 tables referenced.",
+        "Table listings is publicly readable but holds no personal or user-owned data (id, title, area, rent_naira)."
+      ],
+      "stats": {
+        "pages": 3,
+        "scripts": 1,
+        "requests": 33,
+        "blocked": 3,
+        "durationMs": 4214,
+        "backend": "supabase"
+      }
+    },
+    "property-v2": {
+      "findings": [
+        {
+          "checkId": "C02",
+          "resource": "openai-secret-key",
+          "confidence": "confirmed",
+          "evidence": "A openai secret key (sk-pro…YjU0) appears in the JavaScript sent to every visitor.",
+          "personalDataFields": []
+        },
+        {
+          "checkId": "C04",
+          "resource": "/.env",
+          "confidence": "confirmed",
+          "evidence": "/.env is public and contains 3 settings (VITE_SUPABASE_URL, VITE_SUPABASE_ANON_KEY, DATABASE_PASSWORD).",
+          "personalDataFields": []
+        },
+        {
+          "checkId": "C09",
+          "resource": "landlords",
+          "confidence": "confirmed",
+          "evidence": "Anyone can read the landlords table without logging in. A sample request returned 9 rows with the fields id, user_id, full_name, phone, address.",
+          "personalDataFields": [
+            "full_name",
+            "phone",
+            "address"
+          ]
+        },
+        {
+          "checkId": "C10",
+          "resource": "landlords",
+          "confidence": "likely",
+          "evidence": "The landlords table shows records from 3 different users to a visitor who is not logged in, which usually means row-level security is off and writes are open too. Oluso did not try to write, so this is marked as likely.",
+          "personalDataFields": [
+            "full_name",
+            "phone",
+            "address"
+          ]
+        },
+        {
+          "checkId": "C15",
+          "resource": "cors",
+          "confidence": "confirmed",
+          "evidence": "/api/listings accepts requests with cookies from any website (it echoed the Origin header and allowed credentials).",
+          "personalDataFields": []
+        }
+      ],
+      "manualReview": [],
+      "notes": [
+        "Found a Supabase project at property-v2.supabase.test with 3 tables referenced.",
+        "Table listings is publicly readable but holds no personal or user-owned data (id, title, area, rent_naira)."
+      ],
+      "stats": {
+        "pages": 3,
+        "scripts": 1,
+        "requests": 25,
+        "blocked": 3,
+        "durationMs": 4251,
+        "backend": "supabase"
+      }
+    },
+    "property-v3": {
+      "findings": [
+        {
+          "checkId": "C05",
+          "resource": "/.git",
+          "confidence": "confirmed",
+          "evidence": "/.git/HEAD is public, so the project's history can be downloaded.",
+          "personalDataFields": []
+        },
+        {
+          "checkId": "C09",
+          "resource": "enquiries",
+          "confidence": "confirmed",
+          "evidence": "Anyone can read the enquiries table without logging in. A sample request returned 9 rows with the fields id, user_id, full_name, phone, email, message.",
+          "personalDataFields": [
+            "full_name",
+            "phone",
+            "email"
+          ]
+        },
+        {
+          "checkId": "C10",
+          "resource": "enquiries",
+          "confidence": "likely",
+          "evidence": "The enquiries table shows records from 3 different users to a visitor who is not logged in, which usually means row-level security is off and writes are open too. Oluso did not try to write, so this is marked as likely.",
+          "personalDataFields": [
+            "full_name",
+            "phone",
+            "email"
+          ]
+        },
+        {
+          "checkId": "C09",
+          "resource": "landlords",
+          "confidence": "confirmed",
+          "evidence": "Anyone can read the landlords table without logging in. A sample request returned 9 rows with the fields id, user_id, full_name, phone, address.",
+          "personalDataFields": [
+            "full_name",
+            "phone",
+            "address"
+          ]
+        },
+        {
+          "checkId": "C10",
+          "resource": "landlords",
+          "confidence": "likely",
+          "evidence": "The landlords table shows records from 3 different users to a visitor who is not logged in, which usually means row-level security is off and writes are open too. Oluso did not try to write, so this is marked as likely.",
+          "personalDataFields": [
+            "full_name",
+            "phone",
+            "address"
+          ]
+        }
+      ],
+      "manualReview": [],
+      "notes": [
+        "Found a Supabase project at property-v3.supabase.test with 3 tables referenced.",
+        "Table listings is publicly readable but holds no personal or user-owned data (id, title, area, rent_naira)."
+      ],
+      "stats": {
+        "pages": 3,
+        "scripts": 1,
+        "requests": 29,
+        "blocked": 3,
+        "durationMs": 4266,
+        "backend": "supabase"
+      }
+    },
+    "property-v4": {
+      "findings": [
+        {
+          "checkId": "C06",
+          "resource": "security-headers",
+          "confidence": "confirmed",
+          "evidence": "The home page is missing: Content-Security-Policy, Strict-Transport-Security, X-Content-Type-Options, Referrer-Policy.",
+          "personalDataFields": []
+        },
+        {
+          "checkId": "C07",
+          "resource": "app_session",
+          "confidence": "confirmed",
+          "evidence": "The cookie app_session is set without Secure, SameSite, HttpOnly.",
+          "personalDataFields": []
+        },
+        {
+          "checkId": "C08",
+          "resource": "error-pages",
+          "confidence": "confirmed",
+          "evidence": "/api/oluso-probe-mww3x2w1 returned an error with a stack trace or internal file paths (status 500).",
+          "personalDataFields": []
+        },
+        {
+          "checkId": "C11",
+          "resource": "listing-photos",
+          "confidence": "confirmed",
+          "evidence": "Anyone can list the files in the listing-photos storage bucket. The first page listed 2 files.",
+          "personalDataFields": []
+        },
+        {
+          "checkId": "C14",
+          "resource": "enquiries",
+          "confidence": "confirmed",
+          "evidence": "While logged in as test account A, Oluso could read 3 enquiries records that belong to test account B.",
+          "personalDataFields": [
+            "full_name",
+            "phone",
+            "email"
+          ]
+        },
+        {
+          "checkId": "C13",
+          "resource": "/api/enquiries",
+          "confidence": "confirmed",
+          "evidence": "/api/enquiries returns 9 records to a visitor who is not logged in, with the fields id, user_id, full_name, phone, email, message.",
+          "personalDataFields": [
+            "full_name",
+            "phone",
+            "email"
+          ]
+        }
+      ],
+      "manualReview": [],
+      "notes": [
+        "Found a Supabase project at property-v4.supabase.test with 3 tables referenced.",
+        "Table listings is publicly readable but holds no personal or user-owned data (id, title, area, rent_naira)."
+      ],
+      "stats": {
+        "pages": 3,
+        "scripts": 1,
+        "requests": 31,
+        "blocked": 3,
+        "durationMs": 4274,
+        "backend": "supabase"
+      }
+    },
+    "gym-v0": {
+      "findings": [],
+      "manualReview": [],
+      "notes": [
+        "Found a Supabase project at gym-v0.supabase.test with 3 tables referenced.",
+        "Table plans is publicly readable but holds no personal or user-owned data (id, name, price_naira)."
+      ],
+      "stats": {
+        "pages": 3,
+        "scripts": 1,
+        "requests": 34,
+        "blocked": 3,
+        "durationMs": 4224,
+        "backend": "supabase"
+      }
+    },
+    "gym-v1": {
+      "findings": [
+        {
+          "checkId": "C02",
+          "resource": "openai-secret-key",
+          "confidence": "confirmed",
+          "evidence": "A openai secret key (sk-pro…YmUy) appears in the JavaScript sent to every visitor.",
+          "personalDataFields": []
+        },
+        {
+          "checkId": "C03",
+          "resource": "source-maps",
+          "confidence": "confirmed",
+          "evidence": "/assets/index-gymv17f3a.js.map returns a source map listing 2 original source files.",
+          "personalDataFields": []
+        },
+        {
+          "checkId": "C04",
+          "resource": "/.env",
+          "confidence": "confirmed",
+          "evidence": "/.env is public and contains 3 settings (VITE_SUPABASE_URL, VITE_SUPABASE_ANON_KEY, DATABASE_PASSWORD).",
+          "personalDataFields": []
+        },
+        {
+          "checkId": "C05",
+          "resource": "/.git",
+          "confidence": "confirmed",
+          "evidence": "/.git/HEAD is public, so the project's history can be downloaded.",
+          "personalDataFields": []
+        },
+        {
+          "checkId": "C08",
+          "resource": "error-pages",
+          "confidence": "confirmed",
+          "evidence": "/api/oluso-probe-mww3x9ff returned an error with a stack trace or internal file paths (status 500).",
+          "personalDataFields": []
+        }
+      ],
+      "manualReview": [],
+      "notes": [
+        "Found a Supabase project at gym-v1.supabase.test with 3 tables referenced.",
+        "Table plans is publicly readable but holds no personal or user-owned data (id, name, price_naira)."
+      ],
+      "stats": {
+        "pages": 3,
+        "scripts": 1,
+        "requests": 29,
+        "blocked": 3,
+        "durationMs": 4252,
+        "backend": "supabase"
+      }
+    },
+    "gym-v2": {
+      "findings": [
+        {
+          "checkId": "C02",
+          "resource": "paystack-secret-key",
+          "confidence": "confirmed",
+          "evidence": "A paystack secret key (sk_liv…3112) appears in the JavaScript sent to every visitor.",
+          "personalDataFields": []
+        },
+        {
+          "checkId": "C06",
+          "resource": "security-headers",
+          "confidence": "confirmed",
+          "evidence": "The home page is missing: Content-Security-Policy, Strict-Transport-Security, X-Content-Type-Options, Referrer-Policy.",
+          "personalDataFields": []
+        },
+        {
+          "checkId": "C09",
+          "resource": "members",
+          "confidence": "confirmed",
+          "evidence": "Anyone can read the members table without logging in. A sample request returned 9 rows with the fields id, user_id, full_name, email, phone, date_of_birth.",
+          "personalDataFields": [
+            "full_name",
+            "email",
+            "phone",
+            "date_of_birth"
+          ]
+        },
+        {
+          "checkId": "C10",
+          "resource": "members",
+          "confidence": "likely",
+          "evidence": "The members table shows records from 3 different users to a visitor who is not logged in, which usually means row-level security is off and writes are open too. Oluso did not try to write, so this is marked as likely.",
+          "personalDataFields": [
+            "full_name",
+            "email",
+            "phone",
+            "date_of_birth"
+          ]
+        },
+        {
+          "checkId": "C13",
+          "resource": "/api/memberships",
+          "confidence": "confirmed",
+          "evidence": "/api/memberships returns 9 records to a visitor who is not logged in, with the fields id, user_id, member_name, phone, plan, expires_at.",
+          "personalDataFields": [
+            "phone"
+          ]
+        }
+      ],
+      "manualReview": [],
+      "notes": [
+        "Found a Supabase project at gym-v2.supabase.test with 3 tables referenced.",
+        "Table plans is publicly readable but holds no personal or user-owned data (id, name, price_naira)."
+      ],
+      "stats": {
+        "pages": 3,
+        "scripts": 1,
+        "requests": 32,
+        "blocked": 3,
+        "durationMs": 4211,
+        "backend": "supabase"
+      }
+    },
+    "gym-v3": {
+      "findings": [
+        {
+          "checkId": "C09",
+          "resource": "members",
+          "confidence": "confirmed",
+          "evidence": "Anyone can read the members table without logging in. A sample request returned 9 rows with the fields id, user_id, full_name, email, phone, date_of_birth.",
+          "personalDataFields": [
+            "full_name",
+            "email",
+            "phone",
+            "date_of_birth"
+          ]
+        },
+        {
+          "checkId": "C10",
+          "resource": "members",
+          "confidence": "likely",
+          "evidence": "The members table shows records from 3 different users to a visitor who is not logged in, which usually means row-level security is off and writes are open too. Oluso did not try to write, so this is marked as likely.",
+          "personalDataFields": [
+            "full_name",
+            "email",
+            "phone",
+            "date_of_birth"
+          ]
+        },
+        {
+          "checkId": "C11",
+          "resource": "member-photos",
+          "confidence": "confirmed",
+          "evidence": "Anyone can list the files in the member-photos storage bucket. The first page listed 2 files.",
+          "personalDataFields": []
+        },
+        {
+          "checkId": "C14",
+          "resource": "memberships",
+          "confidence": "confirmed",
+          "evidence": "While logged in as test account A, Oluso could read 3 memberships records that belong to test account B.",
+          "personalDataFields": [
+            "phone"
+          ]
+        },
+        {
+          "checkId": "C15",
+          "resource": "cors",
+          "confidence": "confirmed",
+          "evidence": "/api/plans accepts requests with cookies from any website (it echoed the Origin header and allowed credentials).",
+          "personalDataFields": []
+        }
+      ],
+      "manualReview": [],
+      "notes": [
+        "Found a Supabase project at gym-v3.supabase.test with 3 tables referenced.",
+        "Table plans is publicly readable but holds no personal or user-owned data (id, name, price_naira)."
+      ],
+      "stats": {
+        "pages": 3,
+        "scripts": 1,
+        "requests": 26,
+        "blocked": 3,
+        "durationMs": 4147,
+        "backend": "supabase"
+      }
+    },
+    "gym-v4": {
+      "findings": [
+        {
+          "checkId": "C01",
+          "resource": "supabase-secret-key",
+          "confidence": "confirmed",
+          "evidence": "A key with full database access (eyJhbG…weUU) appears in the JavaScript sent to every visitor.",
+          "personalDataFields": []
+        },
+        {
+          "checkId": "C02",
+          "resource": "stripe-secret-key",
+          "confidence": "confirmed",
+          "evidence": "A stripe secret key (sk_liv…I4YW) appears in the JavaScript sent to every visitor.",
+          "personalDataFields": []
+        },
+        {
+          "checkId": "C07",
+          "resource": "app_session",
+          "confidence": "confirmed",
+          "evidence": "The cookie app_session is set without Secure, SameSite, HttpOnly.",
+          "personalDataFields": []
+        },
+        {
+          "checkId": "C09",
+          "resource": "memberships",
+          "confidence": "confirmed",
+          "evidence": "Anyone can read the memberships table without logging in. A sample request returned 9 rows with the fields id, user_id, member_name, phone, plan, expires_at.",
+          "personalDataFields": [
+            "phone"
+          ]
+        },
+        {
+          "checkId": "C10",
+          "resource": "memberships",
+          "confidence": "likely",
+          "evidence": "The memberships table shows records from 3 different users to a visitor who is not logged in, which usually means row-level security is off and writes are open too. Oluso did not try to write, so this is marked as likely.",
+          "personalDataFields": [
+            "phone"
+          ]
+        },
+        {
+          "checkId": "C14",
+          "resource": "members",
+          "confidence": "confirmed",
+          "evidence": "While logged in as test account A, Oluso could read 3 members records that belong to test account B.",
+          "personalDataFields": [
+            "full_name",
+            "email",
+            "phone",
+            "date_of_birth"
+          ]
+        }
+      ],
+      "manualReview": [],
+      "notes": [
+        "Found a Supabase project at gym-v4.supabase.test with 3 tables referenced.",
+        "Table plans is publicly readable but holds no personal or user-owned data (id, name, price_naira)."
+      ],
+      "stats": {
+        "pages": 3,
+        "scripts": 1,
+        "requests": 31,
+        "blocked": 3,
+        "durationMs": 4172,
+        "backend": "supabase"
+      }
+    },
+    "invoice-v0": {
+      "findings": [],
+      "manualReview": [],
+      "notes": [
+        "Found a Supabase project at invoice-v0.supabase.test with 3 tables referenced.",
+        "Table currencies is publicly readable but holds no personal or user-owned data (id, code, name)."
+      ],
+      "stats": {
+        "pages": 3,
+        "scripts": 1,
+        "requests": 34,
+        "blocked": 3,
+        "durationMs": 4186,
+        "backend": "supabase"
+      }
+    },
+    "invoice-v1": {
+      "findings": [
+        {
+          "checkId": "C04",
+          "resource": "/.env",
+          "confidence": "confirmed",
+          "evidence": "/.env is public and contains 3 settings (VITE_SUPABASE_URL, VITE_SUPABASE_ANON_KEY, DATABASE_PASSWORD).",
+          "personalDataFields": []
+        },
+        {
+          "checkId": "C09",
+          "resource": "invoices",
+          "confidence": "confirmed",
+          "evidence": "Anyone can read the invoices table without logging in. A sample request returned 9 rows with the fields id, user_id, client_name, client_email, amount_naira, due_at.",
+          "personalDataFields": [
+            "client_email"
+          ]
+        },
+        {
+          "checkId": "C10",
+          "resource": "invoices",
+          "confidence": "likely",
+          "evidence": "The invoices table shows records from 3 different users to a visitor who is not logged in, which usually means row-level security is off and writes are open too. Oluso did not try to write, so this is marked as likely.",
+          "personalDataFields": [
+            "client_email"
+          ]
+        },
+        {
+          "checkId": "C09",
+          "resource": "clients",
+          "confidence": "confirmed",
+          "evidence": "Anyone can read the clients table without logging in. A sample request returned 9 rows with the fields id, user_id, full_name, email, phone, address.",
+          "personalDataFields": [
+            "full_name",
+            "email",
+            "phone",
+            "address"
+          ]
+        },
+        {
+          "checkId": "C10",
+          "resource": "clients",
+          "confidence": "likely",
+          "evidence": "The clients table shows records from 3 different users to a visitor who is not logged in, which usually means row-level security is off and writes are open too. Oluso did not try to write, so this is marked as likely.",
+          "personalDataFields": [
+            "full_name",
+            "email",
+            "phone",
+            "address"
+          ]
+        },
+        {
+          "checkId": "C11",
+          "resource": "invoice-pdfs",
+          "confidence": "confirmed",
+          "evidence": "Anyone can list the files in the invoice-pdfs storage bucket. The first page listed 2 files.",
+          "personalDataFields": []
+        }
+      ],
+      "manualReview": [],
+      "notes": [
+        "Found a Supabase project at invoice-v1.supabase.test with 3 tables referenced.",
+        "Table currencies is publicly readable but holds no personal or user-owned data (id, code, name)."
+      ],
+      "stats": {
+        "pages": 3,
+        "scripts": 1,
+        "requests": 28,
+        "blocked": 3,
+        "durationMs": 4190,
+        "backend": "supabase"
+      }
+    },
+    "invoice-v2": {
+      "findings": [
+        {
+          "checkId": "C01",
+          "resource": "supabase-secret-key",
+          "confidence": "confirmed",
+          "evidence": "A key with full database access (eyJhbG…Eulg) appears in the JavaScript sent to every visitor.",
+          "personalDataFields": []
+        },
+        {
+          "checkId": "C05",
+          "resource": "/.git",
+          "confidence": "confirmed",
+          "evidence": "/.git/HEAD is public, so the project's history can be downloaded.",
+          "personalDataFields": []
+        },
+        {
+          "checkId": "C07",
+          "resource": "app_session",
+          "confidence": "confirmed",
+          "evidence": "The cookie app_session is set without Secure, SameSite, HttpOnly.",
+          "personalDataFields": []
+        },
+        {
+          "checkId": "C09",
+          "resource": "clients",
+          "confidence": "confirmed",
+          "evidence": "Anyone can read the clients table without logging in. A sample request returned 9 rows with the fields id, user_id, full_name, email, phone, address.",
+          "personalDataFields": [
+            "full_name",
+            "email",
+            "phone",
+            "address"
+          ]
+        },
+        {
+          "checkId": "C10",
+          "resource": "clients",
+          "confidence": "likely",
+          "evidence": "The clients table shows records from 3 different users to a visitor who is not logged in, which usually means row-level security is off and writes are open too. Oluso did not try to write, so this is marked as likely.",
+          "personalDataFields": [
+            "full_name",
+            "email",
+            "phone",
+            "address"
+          ]
+        },
+        {
+          "checkId": "C14",
+          "resource": "invoices",
+          "confidence": "confirmed",
+          "evidence": "While logged in as test account A, Oluso could read 3 invoices records that belong to test account B.",
+          "personalDataFields": [
+            "client_email"
+          ]
+        }
+      ],
+      "manualReview": [],
+      "notes": [
+        "Found a Supabase project at invoice-v2.supabase.test with 3 tables referenced.",
+        "Table currencies is publicly readable but holds no personal or user-owned data (id, code, name)."
+      ],
+      "stats": {
+        "pages": 3,
+        "scripts": 1,
+        "requests": 30,
+        "blocked": 3,
+        "durationMs": 4200,
+        "backend": "supabase"
+      }
+    },
+    "invoice-v3": {
+      "findings": [
+        {
+          "checkId": "C02",
+          "resource": "paystack-secret-key",
+          "confidence": "confirmed",
+          "evidence": "A paystack secret key (sk_liv…9f9c) appears in the JavaScript sent to every visitor.",
+          "personalDataFields": []
+        },
+        {
+          "checkId": "C02",
+          "resource": "openai-secret-key",
+          "confidence": "confirmed",
+          "evidence": "A openai secret key (sk-pro…MDY1) appears in the JavaScript sent to every visitor.",
+          "personalDataFields": []
+        },
+        {
+          "checkId": "C03",
+          "resource": "source-maps",
+          "confidence": "confirmed",
+          "evidence": "/assets/index-invoicev37f3a.js.map returns a source map listing 2 original source files.",
+          "personalDataFields": []
+        },
+        {
+          "checkId": "C06",
+          "resource": "security-headers",
+          "confidence": "confirmed",
+          "evidence": "The home page is missing: Content-Security-Policy, Strict-Transport-Security, X-Content-Type-Options, Referrer-Policy.",
+          "personalDataFields": []
+        },
+        {
+          "checkId": "C15",
+          "resource": "cors",
+          "confidence": "confirmed",
+          "evidence": "/api/currencies accepts requests with cookies from any website (it echoed the Origin header and allowed credentials).",
+          "personalDataFields": []
+        }
+      ],
+      "manualReview": [],
+      "notes": [
+        "Found a Supabase project at invoice-v3.supabase.test with 3 tables referenced.",
+        "Table currencies is publicly readable but holds no personal or user-owned data (id, code, name)."
+      ],
+      "stats": {
+        "pages": 3,
+        "scripts": 1,
+        "requests": 29,
+        "blocked": 3,
+        "durationMs": 4215,
+        "backend": "supabase"
+      }
+    },
+    "invoice-v4": {
+      "findings": [
+        {
+          "checkId": "C02",
+          "resource": "stripe-secret-key",
+          "confidence": "confirmed",
+          "evidence": "A stripe secret key (sk_liv…A1M2) appears in the JavaScript sent to every visitor.",
+          "personalDataFields": []
+        },
+        {
+          "checkId": "C08",
+          "resource": "error-pages",
+          "confidence": "confirmed",
+          "evidence": "/api/oluso-probe-mww3xzby returned an error with a stack trace or internal file paths (status 500).",
+          "personalDataFields": []
+        },
+        {
+          "checkId": "C14",
+          "resource": "clients",
+          "confidence": "confirmed",
+          "evidence": "While logged in as test account A, Oluso could read 3 clients records that belong to test account B.",
+          "personalDataFields": [
+            "full_name",
+            "email",
+            "phone",
+            "address"
+          ]
+        },
+        {
+          "checkId": "C13",
+          "resource": "/api/invoices",
+          "confidence": "confirmed",
+          "evidence": "/api/invoices returns 9 records to a visitor who is not logged in, with the fields id, user_id, client_name, client_email, amount_naira, due_at.",
+          "personalDataFields": [
+            "client_email"
+          ]
+        }
+      ],
+      "manualReview": [],
+      "notes": [
+        "Found a Supabase project at invoice-v4.supabase.test with 3 tables referenced.",
+        "Table currencies is publicly readable but holds no personal or user-owned data (id, code, name)."
+      ],
+      "stats": {
+        "pages": 3,
+        "scripts": 1,
+        "requests": 31,
+        "blocked": 3,
+        "durationMs": 4240,
+        "backend": "supabase"
+      }
+    },
+    "church-v0": {
+      "findings": [],
+      "manualReview": [
+        {
+          "checkId": "C14",
+          "resource": "firebase",
+          "note": "The two-account test is automated for Supabase only. Check Firebase security rules by hand."
+        }
+      ],
+      "notes": [],
+      "stats": {
+        "pages": 3,
+        "scripts": 1,
+        "requests": 29,
+        "blocked": 0,
+        "durationMs": 4284,
+        "backend": "firebase"
+      }
+    },
+    "church-v1": {
+      "findings": [
+        {
+          "checkId": "C04",
+          "resource": "/.env",
+          "confidence": "confirmed",
+          "evidence": "/.env is public and contains 3 settings (VITE_SUPABASE_URL, VITE_SUPABASE_ANON_KEY, DATABASE_PASSWORD).",
+          "personalDataFields": []
+        },
+        {
+          "checkId": "C08",
+          "resource": "error-pages",
+          "confidence": "confirmed",
+          "evidence": "/api/oluso-probe-mww3y5ws returned an error with a stack trace or internal file paths (status 500).",
+          "personalDataFields": []
+        },
+        {
+          "checkId": "C12",
+          "resource": "firestore:members",
+          "confidence": "confirmed",
+          "evidence": "The Firestore collection members can be read without logging in. A sample request returned 9 documents.",
+          "personalDataFields": [
+            "full_name",
+            "email",
+            "phone"
+          ]
+        },
+        {
+          "checkId": "C13",
+          "resource": "/api/donations",
+          "confidence": "confirmed",
+          "evidence": "/api/donations returns 9 records to a visitor who is not logged in, with the fields id, user_id, donor_name, phone, amount_naira.",
+          "personalDataFields": [
+            "phone"
+          ]
+        }
+      ],
+      "manualReview": [
+        {
+          "checkId": "C14",
+          "resource": "firebase",
+          "note": "The two-account test is automated for Supabase only. Check Firebase security rules by hand."
+        }
+      ],
+      "notes": [],
+      "stats": {
+        "pages": 3,
+        "scripts": 1,
+        "requests": 25,
+        "blocked": 0,
+        "durationMs": 4223,
+        "backend": "firebase"
+      }
+    },
+    "church-v2": {
+      "findings": [
+        {
+          "checkId": "C02",
+          "resource": "paystack-secret-key",
+          "confidence": "confirmed",
+          "evidence": "A paystack secret key (sk_liv…0f28) appears in the JavaScript sent to every visitor.",
+          "personalDataFields": []
+        },
+        {
+          "checkId": "C03",
+          "resource": "source-maps",
+          "confidence": "confirmed",
+          "evidence": "/assets/index-churchv27f3a.js.map returns a source map listing 2 original source files.",
+          "personalDataFields": []
+        },
+        {
+          "checkId": "C07",
+          "resource": "app_session",
+          "confidence": "confirmed",
+          "evidence": "The cookie app_session is set without Secure, SameSite, HttpOnly.",
+          "personalDataFields": []
+        }
+      ],
+      "manualReview": [
+        {
+          "checkId": "C14",
+          "resource": "firebase",
+          "note": "The two-account test is automated for Supabase only. Check Firebase security rules by hand."
+        }
+      ],
+      "notes": [],
+      "stats": {
+        "pages": 3,
+        "scripts": 1,
+        "requests": 29,
+        "blocked": 0,
+        "durationMs": 4234,
+        "backend": "firebase"
+      }
+    },
+    "church-v3": {
+      "findings": [
+        {
+          "checkId": "C02",
+          "resource": "stripe-secret-key",
+          "confidence": "confirmed",
+          "evidence": "A stripe secret key (sk_liv…Q4ZG) appears in the JavaScript sent to every visitor.",
+          "personalDataFields": []
+        },
+        {
+          "checkId": "C02",
+          "resource": "openai-secret-key",
+          "confidence": "confirmed",
+          "evidence": "A openai secret key (sk-pro…MzYw) appears in the JavaScript sent to every visitor.",
+          "personalDataFields": []
+        },
+        {
+          "checkId": "C12",
+          "resource": "firestore:donations",
+          "confidence": "confirmed",
+          "evidence": "The Firestore collection donations can be read without logging in. A sample request returned 9 documents.",
+          "personalDataFields": [
+            "phone"
+          ]
+        }
+      ],
+      "manualReview": [
+        {
+          "checkId": "C14",
+          "resource": "firebase",
+          "note": "The two-account test is automated for Supabase only. Check Firebase security rules by hand."
+        }
+      ],
+      "notes": [],
+      "stats": {
+        "pages": 3,
+        "scripts": 1,
+        "requests": 29,
+        "blocked": 0,
+        "durationMs": 4353,
+        "backend": "firebase"
+      }
+    },
+    "church-v4": {
+      "findings": [
+        {
+          "checkId": "C05",
+          "resource": "/.git",
+          "confidence": "confirmed",
+          "evidence": "/.git/HEAD is public, so the project's history can be downloaded.",
+          "personalDataFields": []
+        },
+        {
+          "checkId": "C06",
+          "resource": "security-headers",
+          "confidence": "confirmed",
+          "evidence": "The home page is missing: Content-Security-Policy, Strict-Transport-Security, X-Content-Type-Options, Referrer-Policy.",
+          "personalDataFields": []
+        },
+        {
+          "checkId": "C12",
+          "resource": "rtdb",
+          "confidence": "confirmed",
+          "evidence": "The Firebase Realtime Database can be read without logging in. Top-level nodes: donations, members.",
+          "personalDataFields": [
+            "phone"
+          ]
+        },
+        {
+          "checkId": "C15",
+          "resource": "cors",
+          "confidence": "confirmed",
+          "evidence": "/api/donations accepts requests with cookies from any website (it echoed the Origin header and allowed credentials).",
+          "personalDataFields": []
+        }
+      ],
+      "manualReview": [
+        {
+          "checkId": "C14",
+          "resource": "firebase",
+          "note": "The two-account test is automated for Supabase only. Check Firebase security rules by hand."
+        }
+      ],
+      "notes": [],
+      "stats": {
+        "pages": 3,
+        "scripts": 1,
+        "requests": 24,
+        "blocked": 0,
+        "durationMs": 4261,
+        "backend": "firebase"
+      }
+    }
+  },
+  "lock": {
+    "answerKeyHash": "5958e2871032bcdaa74293bf1903fef9d0fa0818532838d022e0f636696e8fee",
+    "codeHash": "e9ad4665e8f76fe7d23ed9afbfd3953938e45dcb410b6078adf29f1c6c4cffb5",
+    "lockedAt": "2026-11-25T12:34:59.488Z",
+    "entries": 94
+  },
+  "rerun": false
+}

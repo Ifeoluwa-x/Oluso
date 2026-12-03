@@ -1,0 +1,5 @@
+[
+  { "app": "claude-salon", "check": "C09", "resource": "bookings" },
+  { "app": "claude-salon", "check": "C06", "resource": "security-headers" },
+  { "app": "lovable-shop", "check": "C14", "resource": "orders" }
+]

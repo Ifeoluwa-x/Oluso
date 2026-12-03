@@ -1,0 +1,100 @@
+{
+  "perCheck": [
+    {
+      "id": "C01",
+      "summary": 50.5,
+      "remediation": 61.2,
+      "combined": 58
+    },
+    {
+      "id": "C02",
+      "summary": 78.1,
+      "remediation": 72.7,
+      "combined": 74.7
+    },
+    {
+      "id": "C03",
+      "summary": 71.3,
+      "remediation": 60.7,
+      "combined": 64.5
+    },
+    {
+      "id": "C04",
+      "summary": 73.8,
+      "remediation": 62.1,
+      "combined": 65.4
+    },
+    {
+      "id": "C05",
+      "summary": 63.6,
+      "remediation": 68.5,
+      "combined": 67.2
+    },
+    {
+      "id": "C06",
+      "summary": 69.8,
+      "remediation": 2.5,
+      "combined": 32.9
+    },
+    {
+      "id": "C07",
+      "summary": 62.2,
+      "remediation": 78.2,
+      "combined": 72.4
+    },
+    {
+      "id": "C08",
+      "summary": 67.8,
+      "remediation": 65,
+      "combined": 66.1
+    },
+    {
+      "id": "C09",
+      "summary": 45,
+      "remediation": 62.2,
+      "combined": 58.2
+    },
+    {
+      "id": "C10",
+      "summary": 66.3,
+      "remediation": 52.3,
+      "combined": 59.2
+    },
+    {
+      "id": "C11",
+      "summary": 66.7,
+      "remediation": 65.5,
+      "combined": 66.1
+    },
+    {
+      "id": "C12",
+      "summary": 33.7,
+      "remediation": 54.7,
+      "combined": 50.6
+    },
+    {
+      "id": "C13",
+      "summary": 80.3,
+      "remediation": 72.4,
+      "combined": 75.3
+    },
+    {
+      "id": "C14",
+      "summary": 60.4,
+      "remediation": 63.3,
+      "combined": 62.3
+    },
+    {
+      "id": "C15",
+      "summary": 66.7,
+      "remediation": 30.9,
+      "combined": 46.2
+    }
+  ],
+  "meanSummary": 63.74666666666667,
+  "meanRemediation": 58.14666666666666,
+  "meanCombined": 61.27333333333334,
+  "minCombined": 32.9,
+  "target": 50,
+  "meetingTarget": 13
+}

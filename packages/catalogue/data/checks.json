@@ -1,0 +1,294 @@
+[
+  {
+    "id": "C01",
+    "name": "Supabase service-role key exposed in the browser",
+    "kind": "passive",
+    "backend": "supabase",
+    "requires": "none",
+    "owasp": ["A07:2025"],
+    "cwe": ["CWE-798"],
+    "ndpa": ["s24", "s39", "s40"],
+    "baseSeverity": "critical",
+    "summary": "Your app sends its Supabase service-role key to every visitor. This key ignores all database security rules, so anyone who opens your site can read, change or delete all of your data.",
+    "remediation": [
+      "In the Supabase dashboard, open Project Settings, then API Keys, and create a new service-role key so the leaked one stops working.",
+      "Remove the service-role key from every file that runs in the browser. Only the anon or publishable key belongs there.",
+      "Keep the service-role key only on a server or in a Supabase Edge Function, never in frontend code.",
+      "Check your database for rows you did not create, in case the key was already used."
+    ],
+    "ndpaNote": "Anyone could have read the personal data in your database. Section 39 requires you to keep it secure. If you find signs that someone used the key, Section 40 may require you to tell the Commission within 72 hours.",
+    "evidence": "File name and a masked copy of the key (first and last four characters only)."
+  },
+  {
+    "id": "C02",
+    "name": "Third-party secret key exposed in the browser",
+    "kind": "passive",
+    "backend": "any",
+    "requires": "none",
+    "owasp": ["A07:2025"],
+    "cwe": ["CWE-798"],
+    "ndpa": ["s39"],
+    "baseSeverity": "high",
+    "summary": "A secret key for another service, such as a payment or AI provider, is in your website code. Anyone can copy it and use the service in your name, and you may be billed for it.",
+    "remediation": [
+      "Log in to the provider (for example Paystack, Stripe or OpenAI) and cancel the exposed key straight away.",
+      "Create a new key and store it only on a server or in an Edge Function.",
+      "Move any code that uses the key to that server, and let your website call the server instead.",
+      "Check the provider's usage page for activity you do not recognise."
+    ],
+    "ndpaNote": "If the provider holds your customers' details, such as payments, a leaked key may expose them. Section 39 requires you to protect that data.",
+    "evidence": "Provider name, file name and a masked copy of the key."
+  },
+  {
+    "id": "C03",
+    "name": "Source maps publicly available",
+    "kind": "passive",
+    "backend": "any",
+    "requires": "none",
+    "owasp": ["A01:2025"],
+    "cwe": ["CWE-540"],
+    "ndpa": ["s39"],
+    "baseSeverity": "low",
+    "summary": "Your site publishes source map files. These let anyone rebuild your original, readable code, which makes it easier to find secrets and weak spots.",
+    "remediation": [
+      "Turn off source maps for production builds in your build settings (for example, build.sourcemap set to false in Vite).",
+      "Delete any .map files that are already published, then redeploy.",
+      "If you need source maps for error tracking, upload them privately to your error-tracking service instead."
+    ],
+    "evidence": "URL of one exposed .map file and the number found."
+  },
+  {
+    "id": "C04",
+    "name": "Environment file publicly accessible",
+    "kind": "passive",
+    "backend": "any",
+    "requires": "none",
+    "owasp": ["A01:2025"],
+    "cwe": ["CWE-538"],
+    "ndpa": ["s24", "s39", "s40"],
+    "baseSeverity": "high",
+    "summary": "A .env file can be downloaded from your website. These files usually hold passwords and secret keys.",
+    "remediation": [
+      "Delete the .env file from your public folder and redeploy.",
+      "Treat every key and password in it as leaked: change each one with its provider.",
+      "Set your environment values in your hosting dashboard (for example Vercel or Netlify) instead of in a file.",
+      "Add .env to your .gitignore file so it is never uploaded again."
+    ],
+    "ndpaNote": "If the file holds database or service passwords, personal data may have been open to anyone. Section 39 applies, and Section 40 may apply if the passwords were used.",
+    "evidence": "URL of the file and the names of the variables found, never their values."
+  },
+  {
+    "id": "C05",
+    "name": "Git repository folder publicly accessible",
+    "kind": "passive",
+    "backend": "any",
+    "requires": "none",
+    "owasp": ["A01:2025"],
+    "cwe": ["CWE-538"],
+    "ndpa": ["s39"],
+    "baseSeverity": "medium",
+    "summary": "Your site exposes its .git folder. Anyone can download your full code history, including secrets that were deleted later.",
+    "remediation": [
+      "Make sure your deployment publishes only the built files, not the project folder.",
+      "Block access to any path starting with /.git on your host.",
+      "Change any secret that was ever committed to the repository, even if it was removed later."
+    ],
+    "evidence": "URL of the exposed .git/HEAD file."
+  },
+  {
+    "id": "C06",
+    "name": "Important security headers missing",
+    "kind": "passive",
+    "backend": "any",
+    "requires": "none",
+    "owasp": ["A02:2025"],
+    "cwe": [],
+    "owaspNote": "OWASP A02:2025 lists missing security headers as a misconfiguration but does not assign a CWE to it.",
+    "ndpa": ["s39"],
+    "baseSeverity": "low",
+    "summary": "Your site does not send some of the instructions that tell browsers to block common attacks, such as other sites loading your pages in a hidden frame.",
+    "remediation": [
+      "Add these headers in your hosting settings: Strict-Transport-Security, Content-Security-Policy, X-Content-Type-Options set to nosniff, and Referrer-Policy.",
+      "Block framing with Content-Security-Policy frame-ancestors 'none' or X-Frame-Options set to DENY.",
+      "Redeploy and run the scan again to confirm the headers are present."
+    ],
+    "evidence": "Names of the missing headers."
+  },
+  {
+    "id": "C07",
+    "name": "Cookies set without security flags",
+    "kind": "passive",
+    "backend": "any",
+    "requires": "none",
+    "owasp": ["A02:2025"],
+    "cwe": ["CWE-614", "CWE-1004"],
+    "ndpa": ["s39"],
+    "baseSeverity": "low",
+    "summary": "Some cookies are missing the Secure or HttpOnly flags. Without them, a cookie can be sent over an insecure connection or read by malicious scripts.",
+    "remediation": [
+      "Set the Secure flag on every cookie so it is only sent over HTTPS.",
+      "Set the HttpOnly flag on login and session cookies so page scripts cannot read them.",
+      "Set SameSite to Lax or Strict unless you have a clear reason not to."
+    ],
+    "evidence": "Cookie names and the missing flags, never cookie values."
+  },
+  {
+    "id": "C08",
+    "name": "Error messages reveal internal details",
+    "kind": "passive",
+    "backend": "any",
+    "requires": "none",
+    "owasp": ["A10:2025"],
+    "cwe": ["CWE-209"],
+    "ndpa": ["s39"],
+    "baseSeverity": "low",
+    "summary": "When something goes wrong, your site shows technical details such as file paths, code lines or database errors. Attackers use these to plan attacks.",
+    "remediation": [
+      "Show visitors a short, friendly error message instead of the technical details.",
+      "Send the full error to your logs or error-tracking service, where only you can see it.",
+      "Make sure your production build does not run in debug or development mode."
+    ],
+    "evidence": "URL that produced the error and the type of detail revealed."
+  },
+  {
+    "id": "C09",
+    "name": "Database table readable without logging in",
+    "kind": "active",
+    "backend": "supabase",
+    "requires": "none",
+    "owasp": ["A01:2025"],
+    "cwe": ["CWE-862", "CWE-200", "CWE-359"],
+    "ndpa": ["s24", "s39", "s40"],
+    "baseSeverity": "high",
+    "severityWithPersonalData": "critical",
+    "summary": "Anyone on the internet can read this table without logging in, using only the public key that your site already shares with every visitor.",
+    "remediation": [
+      "In the Supabase dashboard, open Table Editor, select this table and turn on Row Level Security.",
+      "Add a policy that lets each user read only their own rows, for example: auth.uid() = user_id.",
+      "If some rows really should be public, write a policy that allows only those rows and only the columns that need to be public.",
+      "Run the scan again to confirm the table is no longer readable."
+    ],
+    "ndpaNote": "This table appears to hold personal data. Section 39 requires you to secure it. If anyone has already read it without permission, Section 40 may require you to tell the Commission within 72 hours.",
+    "evidence": "Table name, column names and whether at least one row was returned. Row contents are never stored."
+  },
+  {
+    "id": "C10",
+    "name": "Database table likely writable without logging in",
+    "kind": "active",
+    "backend": "supabase",
+    "requires": "none",
+    "owasp": ["A01:2025"],
+    "cwe": ["CWE-862", "CWE-285"],
+    "ndpa": ["s24", "s39"],
+    "baseSeverity": "high",
+    "severityWithPersonalData": "critical",
+    "summary": "The database did not block an attempt to add a row to this table without logging in. Oluso does not write any data, so this is reported as likely rather than confirmed, but it suggests anyone could add or change records.",
+    "remediation": [
+      "Turn on Row Level Security for this table in the Supabase dashboard.",
+      "Add insert and update policies that allow only logged-in users, and only for their own rows, for example: auth.uid() = user_id.",
+      "Remove any policy that allows the anon role to insert, update or delete."
+    ],
+    "ndpaNote": "If people can add or change records, the accuracy and integrity of personal data are at risk. Section 39 covers integrity as well as confidentiality.",
+    "evidence": "Table name and the database response code. No data is written."
+  },
+  {
+    "id": "C11",
+    "name": "Storage bucket lists its files publicly",
+    "kind": "active",
+    "backend": "supabase",
+    "requires": "none",
+    "owasp": ["A01:2025"],
+    "cwe": ["CWE-552"],
+    "ndpa": ["s39", "s40"],
+    "baseSeverity": "medium",
+    "severityWithPersonalData": "high",
+    "summary": "Anyone can see the list of files in this storage bucket, and may be able to download them. Uploaded files often include photos, IDs and documents.",
+    "remediation": [
+      "In the Supabase dashboard, open Storage and make the bucket private unless every file in it is meant to be public.",
+      "Add storage policies so users can only list and download their own files.",
+      "Use signed URLs, which expire, when a user needs to share a private file."
+    ],
+    "ndpaNote": "If the bucket holds files about people, such as ID cards or photos, Section 39 requires you to protect them.",
+    "evidence": "Bucket name and the number of files listed. File names that look personal are masked."
+  },
+  {
+    "id": "C12",
+    "name": "Firebase database readable without logging in",
+    "kind": "active",
+    "backend": "firebase",
+    "requires": "none",
+    "owasp": ["A01:2025"],
+    "cwe": ["CWE-862", "CWE-200", "CWE-359"],
+    "ndpa": ["s24", "s39", "s40"],
+    "baseSeverity": "high",
+    "severityWithPersonalData": "critical",
+    "summary": "Your Firebase security rules let anyone read this collection or database path without logging in.",
+    "remediation": [
+      "In the Firebase console, open Firestore or Realtime Database, then Rules.",
+      "Replace rules such as 'allow read: if true' with rules that require login, for example 'allow read: if request.auth != null'.",
+      "Go further and limit each user to their own documents, for example 'request.auth.uid == userId'.",
+      "Use the Rules Playground in the console to test the change before publishing it."
+    ],
+    "ndpaNote": "This data appears to include personal details. Section 39 requires you to secure it, and Section 40 may apply if it has already been accessed.",
+    "evidence": "Collection or path name and field names. Document contents are never stored."
+  },
+  {
+    "id": "C13",
+    "name": "API route returns data without logging in",
+    "kind": "active",
+    "backend": "any",
+    "requires": "none",
+    "owasp": ["A01:2025"],
+    "cwe": ["CWE-862"],
+    "ndpa": ["s24", "s39", "s40"],
+    "baseSeverity": "medium",
+    "severityWithPersonalData": "high",
+    "summary": "One of your API routes returns data even when the request has no login token. The page may hide this data, but the route itself is open.",
+    "remediation": [
+      "At the start of the route, check that the request carries a valid login token and reject it with a 401 error if not.",
+      "Check that the logged-in user is allowed to see the specific record being requested.",
+      "Do not rely on the page hiding buttons or links: the route must check access itself."
+    ],
+    "ndpaNote": "If the route returns personal data, Section 39 requires access to be controlled.",
+    "evidence": "Route path, HTTP method and field names in the response. Response contents are never stored."
+  },
+  {
+    "id": "C14",
+    "name": "One user can read another user's records",
+    "kind": "active",
+    "backend": "any",
+    "requires": "testAccounts",
+    "owasp": ["A01:2025"],
+    "cwe": ["CWE-639", "CWE-863"],
+    "ndpa": ["s24", "s39", "s40"],
+    "baseSeverity": "high",
+    "severityWithPersonalData": "critical",
+    "summary": "While logged in as test account B, Oluso could read records that belong to test account A. Any signed-up user can probably read other users' data. Security rules may look switched on, but they do not separate users.",
+    "remediation": [
+      "Find the policy on this table that allows reading. Policies such as 'auth.role() = authenticated' let every logged-in user see every row.",
+      "Change it so each user sees only their own rows, for example: auth.uid() = user_id.",
+      "Check that every table holding user data has a column that records the owner, and that the policy uses it.",
+      "Run the scan again with both test accounts to confirm the fix."
+    ],
+    "ndpaNote": "Any user could see other users' personal data. Section 39 requires you to prevent this. If real users have already seen each other's data, Section 40 may apply.",
+    "evidence": "Table or route name, and the number of account A's records visible to account B. Record contents are never stored."
+  },
+  {
+    "id": "C15",
+    "name": "Cross-origin access allowed from any website",
+    "kind": "active",
+    "backend": "any",
+    "requires": "none",
+    "owasp": ["A02:2025"],
+    "cwe": ["CWE-942"],
+    "ndpa": ["s39"],
+    "baseSeverity": "medium",
+    "summary": "Your API accepts requests from any website and allows login cookies to be sent with them. A malicious site could make requests as your logged-in users.",
+    "remediation": [
+      "Allow only your own domains in the Access-Control-Allow-Origin header. Do not copy back whatever origin the request sends.",
+      "Never combine a wildcard or reflected origin with Access-Control-Allow-Credentials set to true.",
+      "Redeploy and run the scan again."
+    ],
+    "evidence": "Route path and the CORS headers returned."
+  }
+]

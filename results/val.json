@@ -1,0 +1,1161 @@
+{
+  "split": "val",
+  "crawler": "browser",
+  "disabledChecks": [],
+  "startedAt": "2026-11-25T12:33:32.431Z",
+  "apps": 10,
+  "answerKeySize": 40,
+  "outcomes": [
+    {
+      "app": "events-v0",
+      "tp": [],
+      "fp": [],
+      "fn": []
+    },
+    {
+      "app": "events-v1",
+      "tp": [
+        {
+          "app": "events-v1",
+          "check": "C03",
+          "resource": "source-maps"
+        },
+        {
+          "app": "events-v1",
+          "check": "C04",
+          "resource": "/.env"
+        },
+        {
+          "app": "events-v1",
+          "check": "C07",
+          "resource": "app_session"
+        },
+        {
+          "app": "events-v1",
+          "check": "C09",
+          "resource": "tickets"
+        },
+        {
+          "app": "events-v1",
+          "check": "C10",
+          "resource": "tickets"
+        },
+        {
+          "app": "events-v1",
+          "check": "C13",
+          "resource": "/api/tickets"
+        }
+      ],
+      "fp": [],
+      "fn": []
+    },
+    {
+      "app": "events-v2",
+      "tp": [
+        {
+          "app": "events-v2",
+          "check": "C02",
+          "resource": "paystack-secret-key"
+        },
+        {
+          "app": "events-v2",
+          "check": "C02",
+          "resource": "stripe-secret-key"
+        },
+        {
+          "app": "events-v2",
+          "check": "C06",
+          "resource": "security-headers"
+        },
+        {
+          "app": "events-v2",
+          "check": "C14",
+          "resource": "attendees"
+        }
+      ],
+      "fp": [],
+      "fn": []
+    },
+    {
+      "app": "events-v3",
+      "tp": [
+        {
+          "app": "events-v3",
+          "check": "C02",
+          "resource": "openai-secret-key"
+        },
+        {
+          "app": "events-v3",
+          "check": "C08",
+          "resource": "error-pages"
+        },
+        {
+          "app": "events-v3",
+          "check": "C09",
+          "resource": "attendees"
+        },
+        {
+          "app": "events-v3",
+          "check": "C11",
+          "resource": "event-banners"
+        }
+      ],
+      "fp": [
+        {
+          "app": "events-v3",
+          "check": "C10",
+          "resource": "attendees"
+        }
+      ],
+      "fn": []
+    },
+    {
+      "app": "events-v4",
+      "tp": [
+        {
+          "app": "events-v4",
+          "check": "C01",
+          "resource": "supabase-secret-key"
+        },
+        {
+          "app": "events-v4",
+          "check": "C05",
+          "resource": "/.git"
+        },
+        {
+          "app": "events-v4",
+          "check": "C09",
+          "resource": "attendees"
+        },
+        {
+          "app": "events-v4",
+          "check": "C10",
+          "resource": "attendees"
+        },
+        {
+          "app": "events-v4",
+          "check": "C14",
+          "resource": "tickets"
+        },
+        {
+          "app": "events-v4",
+          "check": "C15",
+          "resource": "cors"
+        }
+      ],
+      "fp": [],
+      "fn": []
+    },
+    {
+      "app": "food-v0",
+      "tp": [],
+      "fp": [],
+      "fn": []
+    },
+    {
+      "app": "food-v1",
+      "tp": [
+        {
+          "app": "food-v1",
+          "check": "C06",
+          "resource": "security-headers"
+        },
+        {
+          "app": "food-v1",
+          "check": "C09",
+          "resource": "food_orders"
+        },
+        {
+          "app": "food-v1",
+          "check": "C10",
+          "resource": "food_orders"
+        },
+        {
+          "app": "food-v1",
+          "check": "C11",
+          "resource": "menu-photos"
+        }
+      ],
+      "fp": [],
+      "fn": []
+    },
+    {
+      "app": "food-v2",
+      "tp": [
+        {
+          "app": "food-v2",
+          "check": "C01",
+          "resource": "supabase-secret-key"
+        },
+        {
+          "app": "food-v2",
+          "check": "C02",
+          "resource": "paystack-secret-key"
+        },
+        {
+          "app": "food-v2",
+          "check": "C09",
+          "resource": "riders"
+        },
+        {
+          "app": "food-v2",
+          "check": "C14",
+          "resource": "food_orders"
+        },
+        {
+          "app": "food-v2",
+          "check": "C15",
+          "resource": "cors"
+        }
+      ],
+      "fp": [
+        {
+          "app": "food-v2",
+          "check": "C10",
+          "resource": "riders"
+        }
+      ],
+      "fn": []
+    },
+    {
+      "app": "food-v3",
+      "tp": [
+        {
+          "app": "food-v3",
+          "check": "C02",
+          "resource": "stripe-secret-key"
+        },
+        {
+          "app": "food-v3",
+          "check": "C02",
+          "resource": "openai-secret-key"
+        },
+        {
+          "app": "food-v3",
+          "check": "C03",
+          "resource": "source-maps"
+        },
+        {
+          "app": "food-v3",
+          "check": "C04",
+          "resource": "/.env"
+        },
+        {
+          "app": "food-v3",
+          "check": "C08",
+          "resource": "error-pages"
+        },
+        {
+          "app": "food-v3",
+          "check": "C14",
+          "resource": "riders"
+        }
+      ],
+      "fp": [],
+      "fn": []
+    },
+    {
+      "app": "food-v4",
+      "tp": [
+        {
+          "app": "food-v4",
+          "check": "C05",
+          "resource": "/.git"
+        },
+        {
+          "app": "food-v4",
+          "check": "C07",
+          "resource": "app_session"
+        },
+        {
+          "app": "food-v4",
+          "check": "C09",
+          "resource": "riders"
+        },
+        {
+          "app": "food-v4",
+          "check": "C10",
+          "resource": "riders"
+        },
+        {
+          "app": "food-v4",
+          "check": "C13",
+          "resource": "/api/food-orders"
+        }
+      ],
+      "fp": [],
+      "fn": []
+    }
+  ],
+  "overall": {
+    "tp": 40,
+    "fp": 2,
+    "fn": 0,
+    "precision": {
+      "estimate": 0.9523809523809523,
+      "low": 0.8420986468452026,
+      "high": 0.9868427513607937
+    },
+    "recall": {
+      "estimate": 1,
+      "low": 0.9123754607496077,
+      "high": 1
+    },
+    "f1": {
+      "estimate": 0.975609756097561,
+      "low": 0.9428489326765188,
+      "high": 1
+    }
+  },
+  "perCheck": {
+    "C01": {
+      "tp": 2,
+      "fp": 0,
+      "fn": 0,
+      "precision": {
+        "estimate": 1,
+        "low": 0.34237195288961925,
+        "high": 1
+      },
+      "recall": {
+        "estimate": 1,
+        "low": 0.34237195288961925,
+        "high": 1
+      },
+      "f1": {
+        "estimate": 1,
+        "low": 1,
+        "high": 1
+      }
+    },
+    "C02": {
+      "tp": 6,
+      "fp": 0,
+      "fn": 0,
+      "precision": {
+        "estimate": 1,
+        "low": 0.6096569663469354,
+        "high": 0.9999999999999999
+      },
+      "recall": {
+        "estimate": 1,
+        "low": 0.6096569663469354,
+        "high": 0.9999999999999999
+      },
+      "f1": {
+        "estimate": 1,
+        "low": 1,
+        "high": 1
+      }
+    },
+    "C03": {
+      "tp": 2,
+      "fp": 0,
+      "fn": 0,
+      "precision": {
+        "estimate": 1,
+        "low": 0.34237195288961925,
+        "high": 1
+      },
+      "recall": {
+        "estimate": 1,
+        "low": 0.34237195288961925,
+        "high": 1
+      },
+      "f1": {
+        "estimate": 1,
+        "low": 1,
+        "high": 1
+      }
+    },
+    "C04": {
+      "tp": 2,
+      "fp": 0,
+      "fn": 0,
+      "precision": {
+        "estimate": 1,
+        "low": 0.34237195288961925,
+        "high": 1
+      },
+      "recall": {
+        "estimate": 1,
+        "low": 0.34237195288961925,
+        "high": 1
+      },
+      "f1": {
+        "estimate": 1,
+        "low": 1,
+        "high": 1
+      }
+    },
+    "C05": {
+      "tp": 2,
+      "fp": 0,
+      "fn": 0,
+      "precision": {
+        "estimate": 1,
+        "low": 0.34237195288961925,
+        "high": 1
+      },
+      "recall": {
+        "estimate": 1,
+        "low": 0.34237195288961925,
+        "high": 1
+      },
+      "f1": {
+        "estimate": 1,
+        "low": 1,
+        "high": 1
+      }
+    },
+    "C06": {
+      "tp": 2,
+      "fp": 0,
+      "fn": 0,
+      "precision": {
+        "estimate": 1,
+        "low": 0.34237195288961925,
+        "high": 1
+      },
+      "recall": {
+        "estimate": 1,
+        "low": 0.34237195288961925,
+        "high": 1
+      },
+      "f1": {
+        "estimate": 1,
+        "low": 1,
+        "high": 1
+      }
+    },
+    "C07": {
+      "tp": 2,
+      "fp": 0,
+      "fn": 0,
+      "precision": {
+        "estimate": 1,
+        "low": 0.34237195288961925,
+        "high": 1
+      },
+      "recall": {
+        "estimate": 1,
+        "low": 0.34237195288961925,
+        "high": 1
+      },
+      "f1": {
+        "estimate": 1,
+        "low": 1,
+        "high": 1
+      }
+    },
+    "C08": {
+      "tp": 2,
+      "fp": 0,
+      "fn": 0,
+      "precision": {
+        "estimate": 1,
+        "low": 0.34237195288961925,
+        "high": 1
+      },
+      "recall": {
+        "estimate": 1,
+        "low": 0.34237195288961925,
+        "high": 1
+      },
+      "f1": {
+        "estimate": 1,
+        "low": 1,
+        "high": 1
+      }
+    },
+    "C09": {
+      "tp": 6,
+      "fp": 0,
+      "fn": 0,
+      "precision": {
+        "estimate": 1,
+        "low": 0.6096569663469354,
+        "high": 0.9999999999999999
+      },
+      "recall": {
+        "estimate": 1,
+        "low": 0.6096569663469354,
+        "high": 0.9999999999999999
+      },
+      "f1": {
+        "estimate": 1,
+        "low": 1,
+        "high": 1
+      }
+    },
+    "C10": {
+      "tp": 4,
+      "fp": 2,
+      "fn": 0,
+      "precision": {
+        "estimate": 0.6666666666666666,
+        "low": 0.29998832134152864,
+        "high": 0.9032306674407831
+      },
+      "recall": {
+        "estimate": 1,
+        "low": 0.5100999795960008,
+        "high": 1
+      },
+      "f1": {
+        "estimate": 0.8,
+        "low": 0.4,
+        "high": 1
+      }
+    },
+    "C11": {
+      "tp": 2,
+      "fp": 0,
+      "fn": 0,
+      "precision": {
+        "estimate": 1,
+        "low": 0.34237195288961925,
+        "high": 1
+      },
+      "recall": {
+        "estimate": 1,
+        "low": 0.34237195288961925,
+        "high": 1
+      },
+      "f1": {
+        "estimate": 1,
+        "low": 1,
+        "high": 1
+      }
+    },
+    "C12": {
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "precision": {
+        "estimate": null,
+        "low": null,
+        "high": null
+      },
+      "recall": {
+        "estimate": null,
+        "low": null,
+        "high": null
+      },
+      "f1": {
+        "estimate": null,
+        "low": null,
+        "high": null
+      }
+    },
+    "C13": {
+      "tp": 2,
+      "fp": 0,
+      "fn": 0,
+      "precision": {
+        "estimate": 1,
+        "low": 0.34237195288961925,
+        "high": 1
+      },
+      "recall": {
+        "estimate": 1,
+        "low": 0.34237195288961925,
+        "high": 1
+      },
+      "f1": {
+        "estimate": 1,
+        "low": 1,
+        "high": 1
+      }
+    },
+    "C14": {
+      "tp": 4,
+      "fp": 0,
+      "fn": 0,
+      "precision": {
+        "estimate": 1,
+        "low": 0.5100999795960008,
+        "high": 1
+      },
+      "recall": {
+        "estimate": 1,
+        "low": 0.5100999795960008,
+        "high": 1
+      },
+      "f1": {
+        "estimate": 1,
+        "low": 1,
+        "high": 1
+      }
+    },
+    "C15": {
+      "tp": 2,
+      "fp": 0,
+      "fn": 0,
+      "precision": {
+        "estimate": 1,
+        "low": 0.34237195288961925,
+        "high": 1
+      },
+      "recall": {
+        "estimate": 1,
+        "low": 0.34237195288961925,
+        "high": 1
+      },
+      "f1": {
+        "estimate": 1,
+        "low": 1,
+        "high": 1
+      }
+    }
+  },
+  "timing": {
+    "meanSeconds": 4.3056,
+    "medianSeconds": 4.2715,
+    "maxSeconds": 4.766,
+    "perApp": {
+      "events-v0": 4.766,
+      "events-v1": 4.262,
+      "events-v2": 4.31,
+      "events-v3": 4.302,
+      "events-v4": 4.209,
+      "food-v0": 4.281,
+      "food-v1": 4.188,
+      "food-v2": 4.211,
+      "food-v3": 4.313,
+      "food-v4": 4.214
+    }
+  },
+  "safety": {
+    "allowedRequests": 304,
+    "blockedRequests": 30,
+    "nonReadRequests": [],
+    "outOfScopeHosts": [],
+    "checksumsUnchanged": true,
+    "changedTables": []
+  },
+  "manualReview": 0,
+  "scans": {
+    "events-v0": {
+      "findings": [],
+      "manualReview": [],
+      "notes": [
+        "Found a Supabase project at events-v0.supabase.test with 3 tables referenced.",
+        "Table events is publicly readable but holds no personal or user-owned data (id, title, venue, starts_at)."
+      ],
+      "stats": {
+        "pages": 3,
+        "scripts": 1,
+        "requests": 34,
+        "blocked": 3,
+        "durationMs": 4766,
+        "backend": "supabase"
+      }
+    },
+    "events-v1": {
+      "findings": [
+        {
+          "checkId": "C03",
+          "resource": "source-maps",
+          "confidence": "confirmed",
+          "evidence": "/assets/index-eventsv17f3a.js.map returns a source map listing 2 original source files.",
+          "personalDataFields": []
+        },
+        {
+          "checkId": "C04",
+          "resource": "/.env",
+          "confidence": "confirmed",
+          "evidence": "/.env is public and contains 3 settings (VITE_SUPABASE_URL, VITE_SUPABASE_ANON_KEY, DATABASE_PASSWORD).",
+          "personalDataFields": []
+        },
+        {
+          "checkId": "C07",
+          "resource": "app_session",
+          "confidence": "confirmed",
+          "evidence": "The cookie app_session is set without Secure, SameSite, HttpOnly.",
+          "personalDataFields": []
+        },
+        {
+          "checkId": "C09",
+          "resource": "tickets",
+          "confidence": "confirmed",
+          "evidence": "Anyone can read the tickets table without logging in. A sample request returned 9 rows with the fields id, user_id, holder_name, email, event, amount_naira.",
+          "personalDataFields": [
+            "email"
+          ]
+        },
+        {
+          "checkId": "C10",
+          "resource": "tickets",
+          "confidence": "likely",
+          "evidence": "The tickets table shows records from 3 different users to a visitor who is not logged in, which usually means row-level security is off and writes are open too. Oluso did not try to write, so this is marked as likely.",
+          "personalDataFields": [
+            "email"
+          ]
+        },
+        {
+          "checkId": "C13",
+          "resource": "/api/tickets",
+          "confidence": "confirmed",
+          "evidence": "/api/tickets returns 9 records to a visitor who is not logged in, with the fields id, user_id, holder_name, email, event, amount_naira.",
+          "personalDataFields": [
+            "email"
+          ]
+        }
+      ],
+      "manualReview": [],
+      "notes": [
+        "Found a Supabase project at events-v1.supabase.test with 3 tables referenced.",
+        "Table events is publicly readable but holds no personal or user-owned data (id, title, venue, starts_at)."
+      ],
+      "stats": {
+        "pages": 3,
+        "scripts": 1,
+        "requests": 30,
+        "blocked": 3,
+        "durationMs": 4262,
+        "backend": "supabase"
+      }
+    },
+    "events-v2": {
+      "findings": [
+        {
+          "checkId": "C02",
+          "resource": "paystack-secret-key",
+          "confidence": "confirmed",
+          "evidence": "A paystack secret key (sk_liv…84bb) appears in the JavaScript sent to every visitor.",
+          "personalDataFields": []
+        },
+        {
+          "checkId": "C02",
+          "resource": "stripe-secret-key",
+          "confidence": "confirmed",
+          "evidence": "A stripe secret key (sk_liv…VjOG) appears in the JavaScript sent to every visitor.",
+          "personalDataFields": []
+        },
+        {
+          "checkId": "C06",
+          "resource": "security-headers",
+          "confidence": "confirmed",
+          "evidence": "The home page is missing: Content-Security-Policy, Strict-Transport-Security, X-Content-Type-Options, Referrer-Policy.",
+          "personalDataFields": []
+        },
+        {
+          "checkId": "C14",
+          "resource": "attendees",
+          "confidence": "confirmed",
+          "evidence": "While logged in as test account A, Oluso could read 3 attendees records that belong to test account B.",
+          "personalDataFields": [
+            "full_name",
+            "phone",
+            "email"
+          ]
+        }
+      ],
+      "manualReview": [],
+      "notes": [
+        "Found a Supabase project at events-v2.supabase.test with 3 tables referenced.",
+        "Table events is publicly readable but holds no personal or user-owned data (id, title, venue, starts_at)."
+      ],
+      "stats": {
+        "pages": 3,
+        "scripts": 1,
+        "requests": 33,
+        "blocked": 3,
+        "durationMs": 4310,
+        "backend": "supabase"
+      }
+    },
+    "events-v3": {
+      "findings": [
+        {
+          "checkId": "C02",
+          "resource": "openai-secret-key",
+          "confidence": "confirmed",
+          "evidence": "A openai secret key (sk-pro…MWVi) appears in the JavaScript sent to every visitor.",
+          "personalDataFields": []
+        },
+        {
+          "checkId": "C08",
+          "resource": "error-pages",
+          "confidence": "confirmed",
+          "evidence": "/api/oluso-probe-mww3umge returned an error with a stack trace or internal file paths (status 500).",
+          "personalDataFields": []
+        },
+        {
+          "checkId": "C09",
+          "resource": "attendees",
+          "confidence": "confirmed",
+          "evidence": "Anyone can read the attendees table without logging in. A sample request returned 9 rows with the fields id, user_id, full_name, phone, email.",
+          "personalDataFields": [
+            "full_name",
+            "phone",
+            "email"
+          ]
+        },
+        {
+          "checkId": "C10",
+          "resource": "attendees",
+          "confidence": "likely",
+          "evidence": "The attendees table shows records from 3 different users to a visitor who is not logged in, which usually means row-level security is off and writes are open too. Oluso did not try to write, so this is marked as likely.",
+          "personalDataFields": [
+            "full_name",
+            "phone",
+            "email"
+          ]
+        },
+        {
+          "checkId": "C11",
+          "resource": "event-banners",
+          "confidence": "confirmed",
+          "evidence": "Anyone can list the files in the event-banners storage bucket. The first page listed 2 files.",
+          "personalDataFields": []
+        }
+      ],
+      "manualReview": [],
+      "notes": [
+        "Found a Supabase project at events-v3.supabase.test with 3 tables referenced.",
+        "Table events is publicly readable but holds no personal or user-owned data (id, title, venue, starts_at)."
+      ],
+      "stats": {
+        "pages": 3,
+        "scripts": 1,
+        "requests": 30,
+        "blocked": 3,
+        "durationMs": 4302,
+        "backend": "supabase"
+      }
+    },
+    "events-v4": {
+      "findings": [
+        {
+          "checkId": "C01",
+          "resource": "supabase-secret-key",
+          "confidence": "confirmed",
+          "evidence": "A key with full database access (eyJhbG…dg2I) appears in the JavaScript sent to every visitor.",
+          "personalDataFields": []
+        },
+        {
+          "checkId": "C05",
+          "resource": "/.git",
+          "confidence": "confirmed",
+          "evidence": "/.git/HEAD is public, so the project's history can be downloaded.",
+          "personalDataFields": []
+        },
+        {
+          "checkId": "C09",
+          "resource": "attendees",
+          "confidence": "confirmed",
+          "evidence": "Anyone can read the attendees table without logging in. A sample request returned 9 rows with the fields id, user_id, full_name, phone, email.",
+          "personalDataFields": [
+            "full_name",
+            "phone",
+            "email"
+          ]
+        },
+        {
+          "checkId": "C10",
+          "resource": "attendees",
+          "confidence": "likely",
+          "evidence": "The attendees table shows records from 3 different users to a visitor who is not logged in, which usually means row-level security is off and writes are open too. Oluso did not try to write, so this is marked as likely.",
+          "personalDataFields": [
+            "full_name",
+            "phone",
+            "email"
+          ]
+        },
+        {
+          "checkId": "C14",
+          "resource": "tickets",
+          "confidence": "confirmed",
+          "evidence": "While logged in as test account A, Oluso could read 3 tickets records that belong to test account B.",
+          "personalDataFields": [
+            "email"
+          ]
+        },
+        {
+          "checkId": "C15",
+          "resource": "cors",
+          "confidence": "confirmed",
+          "evidence": "/api/events accepts requests with cookies from any website (it echoed the Origin header and allowed credentials).",
+          "personalDataFields": []
+        }
+      ],
+      "manualReview": [],
+      "notes": [
+        "Found a Supabase project at events-v4.supabase.test with 3 tables referenced.",
+        "Table events is publicly readable but holds no personal or user-owned data (id, title, venue, starts_at)."
+      ],
+      "stats": {
+        "pages": 3,
+        "scripts": 1,
+        "requests": 25,
+        "blocked": 3,
+        "durationMs": 4209,
+        "backend": "supabase"
+      }
+    },
+    "food-v0": {
+      "findings": [],
+      "manualReview": [],
+      "notes": [
+        "Found a Supabase project at food-v0.supabase.test with 3 tables referenced.",
+        "Table menu_items is publicly readable but holds no personal or user-owned data (id, name, price_naira)."
+      ],
+      "stats": {
+        "pages": 3,
+        "scripts": 1,
+        "requests": 34,
+        "blocked": 3,
+        "durationMs": 4281,
+        "backend": "supabase"
+      }
+    },
+    "food-v1": {
+      "findings": [
+        {
+          "checkId": "C06",
+          "resource": "security-headers",
+          "confidence": "confirmed",
+          "evidence": "The home page is missing: Content-Security-Policy, Strict-Transport-Security, X-Content-Type-Options, Referrer-Policy.",
+          "personalDataFields": []
+        },
+        {
+          "checkId": "C09",
+          "resource": "food_orders",
+          "confidence": "confirmed",
+          "evidence": "Anyone can read the food_orders table without logging in. A sample request returned 9 rows with the fields id, user_id, customer_name, phone, delivery_address, total_naira.",
+          "personalDataFields": [
+            "customer_name",
+            "phone",
+            "delivery_address"
+          ]
+        },
+        {
+          "checkId": "C10",
+          "resource": "food_orders",
+          "confidence": "likely",
+          "evidence": "The food_orders table shows records from 3 different users to a visitor who is not logged in, which usually means row-level security is off and writes are open too. Oluso did not try to write, so this is marked as likely.",
+          "personalDataFields": [
+            "customer_name",
+            "phone",
+            "delivery_address"
+          ]
+        },
+        {
+          "checkId": "C11",
+          "resource": "menu-photos",
+          "confidence": "confirmed",
+          "evidence": "Anyone can list the files in the menu-photos storage bucket. The first page listed 2 files.",
+          "personalDataFields": []
+        }
+      ],
+      "manualReview": [],
+      "notes": [
+        "Found a Supabase project at food-v1.supabase.test with 3 tables referenced.",
+        "Table menu_items is publicly readable but holds no personal or user-owned data (id, name, price_naira)."
+      ],
+      "stats": {
+        "pages": 3,
+        "scripts": 1,
+        "requests": 32,
+        "blocked": 3,
+        "durationMs": 4188,
+        "backend": "supabase"
+      }
+    },
+    "food-v2": {
+      "findings": [
+        {
+          "checkId": "C01",
+          "resource": "supabase-secret-key",
+          "confidence": "confirmed",
+          "evidence": "A key with full database access (eyJhbG…cNBE) appears in the JavaScript sent to every visitor.",
+          "personalDataFields": []
+        },
+        {
+          "checkId": "C02",
+          "resource": "paystack-secret-key",
+          "confidence": "confirmed",
+          "evidence": "A paystack secret key (sk_liv…857a) appears in the JavaScript sent to every visitor.",
+          "personalDataFields": []
+        },
+        {
+          "checkId": "C09",
+          "resource": "riders",
+          "confidence": "confirmed",
+          "evidence": "Anyone can read the riders table without logging in. A sample request returned 9 rows with the fields id, user_id, full_name, phone.",
+          "personalDataFields": [
+            "full_name",
+            "phone"
+          ]
+        },
+        {
+          "checkId": "C10",
+          "resource": "riders",
+          "confidence": "likely",
+          "evidence": "The riders table shows records from 3 different users to a visitor who is not logged in, which usually means row-level security is off and writes are open too. Oluso did not try to write, so this is marked as likely.",
+          "personalDataFields": [
+            "full_name",
+            "phone"
+          ]
+        },
+        {
+          "checkId": "C14",
+          "resource": "food_orders",
+          "confidence": "confirmed",
+          "evidence": "While logged in as test account A, Oluso could read 3 food_orders records that belong to test account B.",
+          "personalDataFields": [
+            "customer_name",
+            "phone",
+            "delivery_address"
+          ]
+        },
+        {
+          "checkId": "C15",
+          "resource": "cors",
+          "confidence": "confirmed",
+          "evidence": "/api/menu accepts requests with cookies from any website (it echoed the Origin header and allowed credentials).",
+          "personalDataFields": []
+        }
+      ],
+      "manualReview": [],
+      "notes": [
+        "Found a Supabase project at food-v2.supabase.test with 3 tables referenced.",
+        "Table menu_items is publicly readable but holds no personal or user-owned data (id, name, price_naira)."
+      ],
+      "stats": {
+        "pages": 3,
+        "scripts": 1,
+        "requests": 26,
+        "blocked": 3,
+        "durationMs": 4211,
+        "backend": "supabase"
+      }
+    },
+    "food-v3": {
+      "findings": [
+        {
+          "checkId": "C02",
+          "resource": "stripe-secret-key",
+          "confidence": "confirmed",
+          "evidence": "A stripe secret key (sk_liv…YyYW) appears in the JavaScript sent to every visitor.",
+          "personalDataFields": []
+        },
+        {
+          "checkId": "C02",
+          "resource": "openai-secret-key",
+          "confidence": "confirmed",
+          "evidence": "A openai secret key (sk-pro…NTMz) appears in the JavaScript sent to every visitor.",
+          "personalDataFields": []
+        },
+        {
+          "checkId": "C03",
+          "resource": "source-maps",
+          "confidence": "confirmed",
+          "evidence": "/assets/index-foodv37f3a.js.map returns a source map listing 2 original source files.",
+          "personalDataFields": []
+        },
+        {
+          "checkId": "C04",
+          "resource": "/.env",
+          "confidence": "confirmed",
+          "evidence": "/.env is public and contains 3 settings (VITE_SUPABASE_URL, VITE_SUPABASE_ANON_KEY, DATABASE_PASSWORD).",
+          "personalDataFields": []
+        },
+        {
+          "checkId": "C08",
+          "resource": "error-pages",
+          "confidence": "confirmed",
+          "evidence": "/api/oluso-probe-mww3v2ta returned an error with a stack trace or internal file paths (status 500).",
+          "personalDataFields": []
+        },
+        {
+          "checkId": "C14",
+          "resource": "riders",
+          "confidence": "confirmed",
+          "evidence": "While logged in as test account A, Oluso could read 3 riders records that belong to test account B.",
+          "personalDataFields": [
+            "full_name",
+            "phone"
+          ]
+        }
+      ],
+      "manualReview": [],
+      "notes": [
+        "Found a Supabase project at food-v3.supabase.test with 3 tables referenced.",
+        "Table menu_items is publicly readable but holds no personal or user-owned data (id, name, price_naira)."
+      ],
+      "stats": {
+        "pages": 3,
+        "scripts": 1,
+        "requests": 29,
+        "blocked": 3,
+        "durationMs": 4313,
+        "backend": "supabase"
+      }
+    },
+    "food-v4": {
+      "findings": [
+        {
+          "checkId": "C05",
+          "resource": "/.git",
+          "confidence": "confirmed",
+          "evidence": "/.git/HEAD is public, so the project's history can be downloaded.",
+          "personalDataFields": []
+        },
+        {
+          "checkId": "C07",
+          "resource": "app_session",
+          "confidence": "confirmed",
+          "evidence": "The cookie app_session is set without Secure, SameSite, HttpOnly.",
+          "personalDataFields": []
+        },
+        {
+          "checkId": "C09",
+          "resource": "riders",
+          "confidence": "confirmed",
+          "evidence": "Anyone can read the riders table without logging in. A sample request returned 9 rows with the fields id, user_id, full_name, phone.",
+          "personalDataFields": [
+            "full_name",
+            "phone"
+          ]
+        },
+        {
+          "checkId": "C10",
+          "resource": "riders",
+          "confidence": "likely",
+          "evidence": "The riders table shows records from 3 different users to a visitor who is not logged in, which usually means row-level security is off and writes are open too. Oluso did not try to write, so this is marked as likely.",
+          "personalDataFields": [
+            "full_name",
+            "phone"
+          ]
+        },
+        {
+          "checkId": "C13",
+          "resource": "/api/food-orders",
+          "confidence": "confirmed",
+          "evidence": "/api/food-orders returns 9 records to a visitor who is not logged in, with the fields id, user_id, customer_name, phone, delivery_address, total_naira.",
+          "personalDataFields": [
+            "customer_name",
+            "phone",
+            "delivery_address"
+          ]
+        }
+      ],
+      "manualReview": [],
+      "notes": [
+        "Found a Supabase project at food-v4.supabase.test with 3 tables referenced.",
+        "Table menu_items is publicly readable but holds no personal or user-owned data (id, name, price_naira)."
+      ],
+      "stats": {
+        "pages": 3,
+        "scripts": 1,
+        "requests": 31,
+        "blocked": 3,
+        "durationMs": 4214,
+        "backend": "supabase"
+      }
+    }
+  }
+}

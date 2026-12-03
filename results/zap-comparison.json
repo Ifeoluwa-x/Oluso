@@ -1,0 +1,1674 @@
+{
+  "apps": 25,
+  "reportsFound": 25,
+  "missingReports": [],
+  "unmappedAlerts": [
+    "10049",
+    "10055",
+    "10063",
+    "10112",
+    "90004"
+  ],
+  "rows": [
+    {
+      "scope": "All checks",
+      "checks": [
+        "C01",
+        "C02",
+        "C03",
+        "C04",
+        "C05",
+        "C06",
+        "C07",
+        "C08",
+        "C09",
+        "C10",
+        "C11",
+        "C12",
+        "C13",
+        "C14",
+        "C15"
+      ],
+      "oluso": {
+        "tp": 94,
+        "fp": 4,
+        "fn": 0,
+        "precision": {
+          "estimate": 0.9591836734693877,
+          "low": 0.899710305133373,
+          "high": 0.984015009472839
+        },
+        "recall": {
+          "estimate": 1,
+          "low": 0.9607365374237544,
+          "high": 1
+        },
+        "f1": {
+          "estimate": 0.9791666666666666,
+          "low": 0.9595959595959597,
+          "high": 0.9951231294921645
+        }
+      },
+      "zap": {
+        "tp": 10,
+        "fp": 25,
+        "fn": 84,
+        "precision": {
+          "estimate": 0.2857142857142857,
+          "low": 0.16326363398295565,
+          "high": 0.45055248069821086
+        },
+        "recall": {
+          "estimate": 0.10638297872340426,
+          "low": 0.058818256468396224,
+          "high": 0.18485723534694615
+        },
+        "f1": {
+          "estimate": 0.15503875968992248,
+          "low": 0.08128442171518489,
+          "high": 0.224
+        }
+      }
+    },
+    {
+      "scope": "Access control (C09 to C14)",
+      "checks": [
+        "C09",
+        "C10",
+        "C11",
+        "C12",
+        "C13",
+        "C14"
+      ],
+      "oluso": {
+        "tp": 40,
+        "fp": 4,
+        "fn": 0,
+        "precision": {
+          "estimate": 0.9090909090909091,
+          "low": 0.7884048060208251,
+          "high": 0.9640783885211635
+        },
+        "recall": {
+          "estimate": 1,
+          "low": 0.9123754607496077,
+          "high": 1
+        },
+        "f1": {
+          "estimate": 0.9523809523809523,
+          "low": 0.9142857142857143,
+          "high": 0.988235294117647
+        }
+      },
+      "zap": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 40,
+        "precision": {
+          "estimate": null,
+          "low": null,
+          "high": null
+        },
+        "recall": {
+          "estimate": 0,
+          "low": 0,
+          "high": 0.08762453925039232
+        },
+        "f1": {
+          "estimate": 0,
+          "low": 0,
+          "high": 0
+        }
+      }
+    },
+    {
+      "scope": "C01",
+      "checks": [
+        "C01"
+      ],
+      "oluso": {
+        "tp": 4,
+        "fp": 0,
+        "fn": 0,
+        "precision": {
+          "estimate": 1,
+          "low": 0.5100999795960008,
+          "high": 1
+        },
+        "recall": {
+          "estimate": 1,
+          "low": 0.5100999795960008,
+          "high": 1
+        },
+        "f1": {
+          "estimate": 1,
+          "low": 1,
+          "high": 1
+        }
+      },
+      "zap": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 4,
+        "precision": {
+          "estimate": null,
+          "low": null,
+          "high": null
+        },
+        "recall": {
+          "estimate": 0,
+          "low": 0,
+          "high": 0.48990002040399916
+        },
+        "f1": {
+          "estimate": 0,
+          "low": 0,
+          "high": 0
+        }
+      }
+    },
+    {
+      "scope": "C02",
+      "checks": [
+        "C02"
+      ],
+      "oluso": {
+        "tp": 15,
+        "fp": 0,
+        "fn": 0,
+        "precision": {
+          "estimate": 1,
+          "low": 0.7961107336956521,
+          "high": 1
+        },
+        "recall": {
+          "estimate": 1,
+          "low": 0.7961107336956521,
+          "high": 1
+        },
+        "f1": {
+          "estimate": 1,
+          "low": 1,
+          "high": 1
+        }
+      },
+      "zap": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 15,
+        "precision": {
+          "estimate": null,
+          "low": null,
+          "high": null
+        },
+        "recall": {
+          "estimate": 0,
+          "low": 0,
+          "high": 0.20388926630434784
+        },
+        "f1": {
+          "estimate": 0,
+          "low": 0,
+          "high": 0
+        }
+      }
+    },
+    {
+      "scope": "C03",
+      "checks": [
+        "C03"
+      ],
+      "oluso": {
+        "tp": 5,
+        "fp": 0,
+        "fn": 0,
+        "precision": {
+          "estimate": 1,
+          "low": 0.5655085052479191,
+          "high": 1
+        },
+        "recall": {
+          "estimate": 1,
+          "low": 0.5655085052479191,
+          "high": 1
+        },
+        "f1": {
+          "estimate": 1,
+          "low": 1,
+          "high": 1
+        }
+      },
+      "zap": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 5,
+        "precision": {
+          "estimate": null,
+          "low": null,
+          "high": null
+        },
+        "recall": {
+          "estimate": 0,
+          "low": 0,
+          "high": 0.43449149475208104
+        },
+        "f1": {
+          "estimate": 0,
+          "low": 0,
+          "high": 0
+        }
+      }
+    },
+    {
+      "scope": "C04",
+      "checks": [
+        "C04"
+      ],
+      "oluso": {
+        "tp": 5,
+        "fp": 0,
+        "fn": 0,
+        "precision": {
+          "estimate": 1,
+          "low": 0.5655085052479191,
+          "high": 1
+        },
+        "recall": {
+          "estimate": 1,
+          "low": 0.5655085052479191,
+          "high": 1
+        },
+        "f1": {
+          "estimate": 1,
+          "low": 1,
+          "high": 1
+        }
+      },
+      "zap": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 5,
+        "precision": {
+          "estimate": null,
+          "low": null,
+          "high": null
+        },
+        "recall": {
+          "estimate": 0,
+          "low": 0,
+          "high": 0.43449149475208104
+        },
+        "f1": {
+          "estimate": 0,
+          "low": 0,
+          "high": 0
+        }
+      }
+    },
+    {
+      "scope": "C05",
+      "checks": [
+        "C05"
+      ],
+      "oluso": {
+        "tp": 5,
+        "fp": 0,
+        "fn": 0,
+        "precision": {
+          "estimate": 1,
+          "low": 0.5655085052479191,
+          "high": 1
+        },
+        "recall": {
+          "estimate": 1,
+          "low": 0.5655085052479191,
+          "high": 1
+        },
+        "f1": {
+          "estimate": 1,
+          "low": 1,
+          "high": 1
+        }
+      },
+      "zap": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 5,
+        "precision": {
+          "estimate": null,
+          "low": null,
+          "high": null
+        },
+        "recall": {
+          "estimate": 0,
+          "low": 0,
+          "high": 0.43449149475208104
+        },
+        "f1": {
+          "estimate": 0,
+          "low": 0,
+          "high": 0
+        }
+      }
+    },
+    {
+      "scope": "C06",
+      "checks": [
+        "C06"
+      ],
+      "oluso": {
+        "tp": 5,
+        "fp": 0,
+        "fn": 0,
+        "precision": {
+          "estimate": 1,
+          "low": 0.5655085052479191,
+          "high": 1
+        },
+        "recall": {
+          "estimate": 1,
+          "low": 0.5655085052479191,
+          "high": 1
+        },
+        "f1": {
+          "estimate": 1,
+          "low": 1,
+          "high": 1
+        }
+      },
+      "zap": {
+        "tp": 5,
+        "fp": 0,
+        "fn": 0,
+        "precision": {
+          "estimate": 1,
+          "low": 0.5655085052479191,
+          "high": 1
+        },
+        "recall": {
+          "estimate": 1,
+          "low": 0.5655085052479191,
+          "high": 1
+        },
+        "f1": {
+          "estimate": 1,
+          "low": 1,
+          "high": 1
+        }
+      }
+    },
+    {
+      "scope": "C07",
+      "checks": [
+        "C07"
+      ],
+      "oluso": {
+        "tp": 5,
+        "fp": 0,
+        "fn": 0,
+        "precision": {
+          "estimate": 1,
+          "low": 0.5655085052479191,
+          "high": 1
+        },
+        "recall": {
+          "estimate": 1,
+          "low": 0.5655085052479191,
+          "high": 1
+        },
+        "f1": {
+          "estimate": 1,
+          "low": 1,
+          "high": 1
+        }
+      },
+      "zap": {
+        "tp": 5,
+        "fp": 25,
+        "fn": 0,
+        "precision": {
+          "estimate": 0.16666666666666666,
+          "low": 0.07336434240351683,
+          "high": 0.33564705185680177
+        },
+        "recall": {
+          "estimate": 1,
+          "low": 0.5655085052479191,
+          "high": 1
+        },
+        "f1": {
+          "estimate": 0.2857142857142857,
+          "low": 0.13793103448275862,
+          "high": 0.4186046511627907
+        }
+      }
+    },
+    {
+      "scope": "C08",
+      "checks": [
+        "C08"
+      ],
+      "oluso": {
+        "tp": 5,
+        "fp": 0,
+        "fn": 0,
+        "precision": {
+          "estimate": 1,
+          "low": 0.5655085052479191,
+          "high": 1
+        },
+        "recall": {
+          "estimate": 1,
+          "low": 0.5655085052479191,
+          "high": 1
+        },
+        "f1": {
+          "estimate": 1,
+          "low": 1,
+          "high": 1
+        }
+      },
+      "zap": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 5,
+        "precision": {
+          "estimate": null,
+          "low": null,
+          "high": null
+        },
+        "recall": {
+          "estimate": 0,
+          "low": 0,
+          "high": 0.43449149475208104
+        },
+        "f1": {
+          "estimate": 0,
+          "low": 0,
+          "high": 0
+        }
+      }
+    },
+    {
+      "scope": "C09",
+      "checks": [
+        "C09"
+      ],
+      "oluso": {
+        "tp": 12,
+        "fp": 0,
+        "fn": 0,
+        "precision": {
+          "estimate": 1,
+          "low": 0.7574992425007574,
+          "high": 1
+        },
+        "recall": {
+          "estimate": 1,
+          "low": 0.7574992425007574,
+          "high": 1
+        },
+        "f1": {
+          "estimate": 1,
+          "low": 1,
+          "high": 1
+        }
+      },
+      "zap": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 12,
+        "precision": {
+          "estimate": null,
+          "low": null,
+          "high": null
+        },
+        "recall": {
+          "estimate": 0,
+          "low": 0,
+          "high": 0.2425007574992425
+        },
+        "f1": {
+          "estimate": 0,
+          "low": 0,
+          "high": 0
+        }
+      }
+    },
+    {
+      "scope": "C10",
+      "checks": [
+        "C10"
+      ],
+      "oluso": {
+        "tp": 8,
+        "fp": 4,
+        "fn": 0,
+        "precision": {
+          "estimate": 0.6666666666666666,
+          "low": 0.3906175873976139,
+          "high": 0.8618821601026385
+        },
+        "recall": {
+          "estimate": 1,
+          "low": 0.6755843804891231,
+          "high": 1
+        },
+        "f1": {
+          "estimate": 0.8,
+          "low": 0.6152173913043477,
+          "high": 0.9523809523809523
+        }
+      },
+      "zap": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 8,
+        "precision": {
+          "estimate": null,
+          "low": null,
+          "high": null
+        },
+        "recall": {
+          "estimate": 0,
+          "low": 0,
+          "high": 0.3244156195108769
+        },
+        "f1": {
+          "estimate": 0,
+          "low": 0,
+          "high": 0
+        }
+      }
+    },
+    {
+      "scope": "C11",
+      "checks": [
+        "C11"
+      ],
+      "oluso": {
+        "tp": 4,
+        "fp": 0,
+        "fn": 0,
+        "precision": {
+          "estimate": 1,
+          "low": 0.5100999795960008,
+          "high": 1
+        },
+        "recall": {
+          "estimate": 1,
+          "low": 0.5100999795960008,
+          "high": 1
+        },
+        "f1": {
+          "estimate": 1,
+          "low": 1,
+          "high": 1
+        }
+      },
+      "zap": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 4,
+        "precision": {
+          "estimate": null,
+          "low": null,
+          "high": null
+        },
+        "recall": {
+          "estimate": 0,
+          "low": 0,
+          "high": 0.48990002040399916
+        },
+        "f1": {
+          "estimate": 0,
+          "low": 0,
+          "high": 0
+        }
+      }
+    },
+    {
+      "scope": "C12",
+      "checks": [
+        "C12"
+      ],
+      "oluso": {
+        "tp": 3,
+        "fp": 0,
+        "fn": 0,
+        "precision": {
+          "estimate": 1,
+          "low": 0.43849391955098227,
+          "high": 1
+        },
+        "recall": {
+          "estimate": 1,
+          "low": 0.43849391955098227,
+          "high": 1
+        },
+        "f1": {
+          "estimate": 1,
+          "low": 1,
+          "high": 1
+        }
+      },
+      "zap": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 3,
+        "precision": {
+          "estimate": null,
+          "low": null,
+          "high": null
+        },
+        "recall": {
+          "estimate": 0,
+          "low": 0,
+          "high": 0.5615060804490177
+        },
+        "f1": {
+          "estimate": 0,
+          "low": 0,
+          "high": 0
+        }
+      }
+    },
+    {
+      "scope": "C13",
+      "checks": [
+        "C13"
+      ],
+      "oluso": {
+        "tp": 5,
+        "fp": 0,
+        "fn": 0,
+        "precision": {
+          "estimate": 1,
+          "low": 0.5655085052479191,
+          "high": 1
+        },
+        "recall": {
+          "estimate": 1,
+          "low": 0.5655085052479191,
+          "high": 1
+        },
+        "f1": {
+          "estimate": 1,
+          "low": 1,
+          "high": 1
+        }
+      },
+      "zap": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 5,
+        "precision": {
+          "estimate": null,
+          "low": null,
+          "high": null
+        },
+        "recall": {
+          "estimate": 0,
+          "low": 0,
+          "high": 0.43449149475208104
+        },
+        "f1": {
+          "estimate": 0,
+          "low": 0,
+          "high": 0
+        }
+      }
+    },
+    {
+      "scope": "C14",
+      "checks": [
+        "C14"
+      ],
+      "oluso": {
+        "tp": 8,
+        "fp": 0,
+        "fn": 0,
+        "precision": {
+          "estimate": 1,
+          "low": 0.6755843804891231,
+          "high": 1
+        },
+        "recall": {
+          "estimate": 1,
+          "low": 0.6755843804891231,
+          "high": 1
+        },
+        "f1": {
+          "estimate": 1,
+          "low": 1,
+          "high": 1
+        }
+      },
+      "zap": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 8,
+        "precision": {
+          "estimate": null,
+          "low": null,
+          "high": null
+        },
+        "recall": {
+          "estimate": 0,
+          "low": 0,
+          "high": 0.3244156195108769
+        },
+        "f1": {
+          "estimate": 0,
+          "low": 0,
+          "high": 0
+        }
+      }
+    },
+    {
+      "scope": "C15",
+      "checks": [
+        "C15"
+      ],
+      "oluso": {
+        "tp": 5,
+        "fp": 0,
+        "fn": 0,
+        "precision": {
+          "estimate": 1,
+          "low": 0.5655085052479191,
+          "high": 1
+        },
+        "recall": {
+          "estimate": 1,
+          "low": 0.5655085052479191,
+          "high": 1
+        },
+        "f1": {
+          "estimate": 1,
+          "low": 1,
+          "high": 1
+        }
+      },
+      "zap": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 5,
+        "precision": {
+          "estimate": null,
+          "low": null,
+          "high": null
+        },
+        "recall": {
+          "estimate": 0,
+          "low": 0,
+          "high": 0.43449149475208104
+        },
+        "f1": {
+          "estimate": 0,
+          "low": 0,
+          "high": 0
+        }
+      }
+    }
+  ],
+  "criterion": {
+    "scope": "Access control (C09 to C14)",
+    "olusoF1": {
+      "estimate": 0.9523809523809523,
+      "low": 0.9142857142857143,
+      "high": 0.988235294117647
+    },
+    "zapF1": {
+      "estimate": 0,
+      "low": 0,
+      "high": 0
+    },
+    "intervalsOverlap": false,
+    "met": true
+  },
+  "sensitivity": {
+    "excluded": "C07 findings on the non-session theme cookie",
+    "zap": {
+      "tp": 10,
+      "fp": 0,
+      "fn": 84,
+      "precision": {
+        "estimate": 1,
+        "low": 0.7224598312333834,
+        "high": 1
+      },
+      "recall": {
+        "estimate": 0.10638297872340426,
+        "low": 0.058818256468396224,
+        "high": 0.18485723534694615
+      },
+      "f1": {
+        "estimate": 0.1923076923076923,
+        "low": 0.1034130893736805,
+        "high": 0.2745172878311629
+      }
+    }
+  },
+  "zapOutcomes": [
+    {
+      "app": "jobs-v0",
+      "tp": [],
+      "fp": [
+        {
+          "app": "jobs-v0",
+          "check": "C07",
+          "resource": "theme"
+        }
+      ],
+      "fn": []
+    },
+    {
+      "app": "jobs-v1",
+      "tp": [],
+      "fp": [
+        {
+          "app": "jobs-v1",
+          "check": "C07",
+          "resource": "theme"
+        }
+      ],
+      "fn": [
+        {
+          "app": "jobs-v1",
+          "check": "C02",
+          "resource": "openai-secret-key"
+        },
+        {
+          "app": "jobs-v1",
+          "check": "C15",
+          "resource": "cors"
+        },
+        {
+          "app": "jobs-v1",
+          "check": "C09",
+          "resource": "candidates"
+        },
+        {
+          "app": "jobs-v1",
+          "check": "C10",
+          "resource": "candidates"
+        },
+        {
+          "app": "jobs-v1",
+          "check": "C13",
+          "resource": "/api/applications"
+        }
+      ]
+    },
+    {
+      "app": "jobs-v2",
+      "tp": [
+        {
+          "app": "jobs-v2",
+          "check": "C07",
+          "resource": "app_session"
+        }
+      ],
+      "fp": [
+        {
+          "app": "jobs-v2",
+          "check": "C07",
+          "resource": "theme"
+        }
+      ],
+      "fn": [
+        {
+          "app": "jobs-v2",
+          "check": "C11",
+          "resource": "cvs"
+        },
+        {
+          "app": "jobs-v2",
+          "check": "C14",
+          "resource": "candidates"
+        },
+        {
+          "app": "jobs-v2",
+          "check": "C14",
+          "resource": "applications"
+        }
+      ]
+    },
+    {
+      "app": "jobs-v3",
+      "tp": [
+        {
+          "app": "jobs-v3",
+          "check": "C06",
+          "resource": "security-headers"
+        }
+      ],
+      "fp": [
+        {
+          "app": "jobs-v3",
+          "check": "C07",
+          "resource": "theme"
+        }
+      ],
+      "fn": [
+        {
+          "app": "jobs-v3",
+          "check": "C04",
+          "resource": "/.env"
+        },
+        {
+          "app": "jobs-v3",
+          "check": "C09",
+          "resource": "candidates"
+        },
+        {
+          "app": "jobs-v3",
+          "check": "C02",
+          "resource": "paystack-secret-key"
+        },
+        {
+          "app": "jobs-v3",
+          "check": "C03",
+          "resource": "source-maps"
+        }
+      ]
+    },
+    {
+      "app": "jobs-v4",
+      "tp": [],
+      "fp": [
+        {
+          "app": "jobs-v4",
+          "check": "C07",
+          "resource": "theme"
+        }
+      ],
+      "fn": [
+        {
+          "app": "jobs-v4",
+          "check": "C02",
+          "resource": "stripe-secret-key"
+        },
+        {
+          "app": "jobs-v4",
+          "check": "C05",
+          "resource": "/.git"
+        },
+        {
+          "app": "jobs-v4",
+          "check": "C08",
+          "resource": "error-pages"
+        },
+        {
+          "app": "jobs-v4",
+          "check": "C09",
+          "resource": "applications"
+        },
+        {
+          "app": "jobs-v4",
+          "check": "C10",
+          "resource": "applications"
+        },
+        {
+          "app": "jobs-v4",
+          "check": "C01",
+          "resource": "supabase-secret-key"
+        }
+      ]
+    },
+    {
+      "app": "property-v0",
+      "tp": [],
+      "fp": [
+        {
+          "app": "property-v0",
+          "check": "C07",
+          "resource": "theme"
+        }
+      ],
+      "fn": []
+    },
+    {
+      "app": "property-v1",
+      "tp": [],
+      "fp": [
+        {
+          "app": "property-v1",
+          "check": "C07",
+          "resource": "theme"
+        }
+      ],
+      "fn": [
+        {
+          "app": "property-v1",
+          "check": "C03",
+          "resource": "source-maps"
+        },
+        {
+          "app": "property-v1",
+          "check": "C02",
+          "resource": "paystack-secret-key"
+        },
+        {
+          "app": "property-v1",
+          "check": "C02",
+          "resource": "stripe-secret-key"
+        },
+        {
+          "app": "property-v1",
+          "check": "C14",
+          "resource": "landlords"
+        },
+        {
+          "app": "property-v1",
+          "check": "C01",
+          "resource": "supabase-secret-key"
+        }
+      ]
+    },
+    {
+      "app": "property-v2",
+      "tp": [],
+      "fp": [
+        {
+          "app": "property-v2",
+          "check": "C07",
+          "resource": "theme"
+        }
+      ],
+      "fn": [
+        {
+          "app": "property-v2",
+          "check": "C15",
+          "resource": "cors"
+        },
+        {
+          "app": "property-v2",
+          "check": "C04",
+          "resource": "/.env"
+        },
+        {
+          "app": "property-v2",
+          "check": "C09",
+          "resource": "landlords"
+        },
+        {
+          "app": "property-v2",
+          "check": "C10",
+          "resource": "landlords"
+        },
+        {
+          "app": "property-v2",
+          "check": "C02",
+          "resource": "openai-secret-key"
+        }
+      ]
+    },
+    {
+      "app": "property-v3",
+      "tp": [],
+      "fp": [
+        {
+          "app": "property-v3",
+          "check": "C07",
+          "resource": "theme"
+        }
+      ],
+      "fn": [
+        {
+          "app": "property-v3",
+          "check": "C09",
+          "resource": "landlords"
+        },
+        {
+          "app": "property-v3",
+          "check": "C09",
+          "resource": "enquiries"
+        },
+        {
+          "app": "property-v3",
+          "check": "C10",
+          "resource": "enquiries"
+        },
+        {
+          "app": "property-v3",
+          "check": "C05",
+          "resource": "/.git"
+        }
+      ]
+    },
+    {
+      "app": "property-v4",
+      "tp": [
+        {
+          "app": "property-v4",
+          "check": "C06",
+          "resource": "security-headers"
+        },
+        {
+          "app": "property-v4",
+          "check": "C07",
+          "resource": "app_session"
+        }
+      ],
+      "fp": [
+        {
+          "app": "property-v4",
+          "check": "C07",
+          "resource": "theme"
+        }
+      ],
+      "fn": [
+        {
+          "app": "property-v4",
+          "check": "C11",
+          "resource": "listing-photos"
+        },
+        {
+          "app": "property-v4",
+          "check": "C08",
+          "resource": "error-pages"
+        },
+        {
+          "app": "property-v4",
+          "check": "C14",
+          "resource": "enquiries"
+        },
+        {
+          "app": "property-v4",
+          "check": "C13",
+          "resource": "/api/enquiries"
+        }
+      ]
+    },
+    {
+      "app": "gym-v0",
+      "tp": [],
+      "fp": [
+        {
+          "app": "gym-v0",
+          "check": "C07",
+          "resource": "theme"
+        }
+      ],
+      "fn": []
+    },
+    {
+      "app": "gym-v1",
+      "tp": [],
+      "fp": [
+        {
+          "app": "gym-v1",
+          "check": "C07",
+          "resource": "theme"
+        }
+      ],
+      "fn": [
+        {
+          "app": "gym-v1",
+          "check": "C03",
+          "resource": "source-maps"
+        },
+        {
+          "app": "gym-v1",
+          "check": "C04",
+          "resource": "/.env"
+        },
+        {
+          "app": "gym-v1",
+          "check": "C02",
+          "resource": "openai-secret-key"
+        },
+        {
+          "app": "gym-v1",
+          "check": "C08",
+          "resource": "error-pages"
+        },
+        {
+          "app": "gym-v1",
+          "check": "C05",
+          "resource": "/.git"
+        }
+      ]
+    },
+    {
+      "app": "gym-v2",
+      "tp": [
+        {
+          "app": "gym-v2",
+          "check": "C06",
+          "resource": "security-headers"
+        }
+      ],
+      "fp": [
+        {
+          "app": "gym-v2",
+          "check": "C07",
+          "resource": "theme"
+        }
+      ],
+      "fn": [
+        {
+          "app": "gym-v2",
+          "check": "C09",
+          "resource": "members"
+        },
+        {
+          "app": "gym-v2",
+          "check": "C10",
+          "resource": "members"
+        },
+        {
+          "app": "gym-v2",
+          "check": "C13",
+          "resource": "/api/memberships"
+        },
+        {
+          "app": "gym-v2",
+          "check": "C02",
+          "resource": "paystack-secret-key"
+        }
+      ]
+    },
+    {
+      "app": "gym-v3",
+      "tp": [],
+      "fp": [
+        {
+          "app": "gym-v3",
+          "check": "C07",
+          "resource": "theme"
+        }
+      ],
+      "fn": [
+        {
+          "app": "gym-v3",
+          "check": "C14",
+          "resource": "memberships"
+        },
+        {
+          "app": "gym-v3",
+          "check": "C11",
+          "resource": "member-photos"
+        },
+        {
+          "app": "gym-v3",
+          "check": "C09",
+          "resource": "members"
+        },
+        {
+          "app": "gym-v3",
+          "check": "C15",
+          "resource": "cors"
+        }
+      ]
+    },
+    {
+      "app": "gym-v4",
+      "tp": [
+        {
+          "app": "gym-v4",
+          "check": "C07",
+          "resource": "app_session"
+        }
+      ],
+      "fp": [
+        {
+          "app": "gym-v4",
+          "check": "C07",
+          "resource": "theme"
+        }
+      ],
+      "fn": [
+        {
+          "app": "gym-v4",
+          "check": "C09",
+          "resource": "memberships"
+        },
+        {
+          "app": "gym-v4",
+          "check": "C10",
+          "resource": "memberships"
+        },
+        {
+          "app": "gym-v4",
+          "check": "C02",
+          "resource": "stripe-secret-key"
+        },
+        {
+          "app": "gym-v4",
+          "check": "C01",
+          "resource": "supabase-secret-key"
+        },
+        {
+          "app": "gym-v4",
+          "check": "C14",
+          "resource": "members"
+        }
+      ]
+    },
+    {
+      "app": "invoice-v0",
+      "tp": [],
+      "fp": [
+        {
+          "app": "invoice-v0",
+          "check": "C07",
+          "resource": "theme"
+        }
+      ],
+      "fn": []
+    },
+    {
+      "app": "invoice-v1",
+      "tp": [],
+      "fp": [
+        {
+          "app": "invoice-v1",
+          "check": "C07",
+          "resource": "theme"
+        }
+      ],
+      "fn": [
+        {
+          "app": "invoice-v1",
+          "check": "C09",
+          "resource": "invoices"
+        },
+        {
+          "app": "invoice-v1",
+          "check": "C10",
+          "resource": "invoices"
+        },
+        {
+          "app": "invoice-v1",
+          "check": "C11",
+          "resource": "invoice-pdfs"
+        },
+        {
+          "app": "invoice-v1",
+          "check": "C09",
+          "resource": "clients"
+        },
+        {
+          "app": "invoice-v1",
+          "check": "C04",
+          "resource": "/.env"
+        }
+      ]
+    },
+    {
+      "app": "invoice-v2",
+      "tp": [
+        {
+          "app": "invoice-v2",
+          "check": "C07",
+          "resource": "app_session"
+        }
+      ],
+      "fp": [
+        {
+          "app": "invoice-v2",
+          "check": "C07",
+          "resource": "theme"
+        }
+      ],
+      "fn": [
+        {
+          "app": "invoice-v2",
+          "check": "C05",
+          "resource": "/.git"
+        },
+        {
+          "app": "invoice-v2",
+          "check": "C01",
+          "resource": "supabase-secret-key"
+        },
+        {
+          "app": "invoice-v2",
+          "check": "C09",
+          "resource": "clients"
+        },
+        {
+          "app": "invoice-v2",
+          "check": "C10",
+          "resource": "clients"
+        },
+        {
+          "app": "invoice-v2",
+          "check": "C14",
+          "resource": "invoices"
+        }
+      ]
+    },
+    {
+      "app": "invoice-v3",
+      "tp": [
+        {
+          "app": "invoice-v3",
+          "check": "C06",
+          "resource": "security-headers"
+        }
+      ],
+      "fp": [
+        {
+          "app": "invoice-v3",
+          "check": "C07",
+          "resource": "theme"
+        }
+      ],
+      "fn": [
+        {
+          "app": "invoice-v3",
+          "check": "C03",
+          "resource": "source-maps"
+        },
+        {
+          "app": "invoice-v3",
+          "check": "C15",
+          "resource": "cors"
+        },
+        {
+          "app": "invoice-v3",
+          "check": "C02",
+          "resource": "paystack-secret-key"
+        },
+        {
+          "app": "invoice-v3",
+          "check": "C02",
+          "resource": "openai-secret-key"
+        }
+      ]
+    },
+    {
+      "app": "invoice-v4",
+      "tp": [],
+      "fp": [
+        {
+          "app": "invoice-v4",
+          "check": "C07",
+          "resource": "theme"
+        }
+      ],
+      "fn": [
+        {
+          "app": "invoice-v4",
+          "check": "C02",
+          "resource": "stripe-secret-key"
+        },
+        {
+          "app": "invoice-v4",
+          "check": "C13",
+          "resource": "/api/invoices"
+        },
+        {
+          "app": "invoice-v4",
+          "check": "C14",
+          "resource": "clients"
+        },
+        {
+          "app": "invoice-v4",
+          "check": "C08",
+          "resource": "error-pages"
+        }
+      ]
+    },
+    {
+      "app": "church-v0",
+      "tp": [],
+      "fp": [
+        {
+          "app": "church-v0",
+          "check": "C07",
+          "resource": "theme"
+        }
+      ],
+      "fn": []
+    },
+    {
+      "app": "church-v1",
+      "tp": [],
+      "fp": [
+        {
+          "app": "church-v1",
+          "check": "C07",
+          "resource": "theme"
+        }
+      ],
+      "fn": [
+        {
+          "app": "church-v1",
+          "check": "C12",
+          "resource": "firestore:members"
+        },
+        {
+          "app": "church-v1",
+          "check": "C13",
+          "resource": "/api/donations"
+        },
+        {
+          "app": "church-v1",
+          "check": "C08",
+          "resource": "error-pages"
+        },
+        {
+          "app": "church-v1",
+          "check": "C04",
+          "resource": "/.env"
+        }
+      ]
+    },
+    {
+      "app": "church-v2",
+      "tp": [
+        {
+          "app": "church-v2",
+          "check": "C07",
+          "resource": "app_session"
+        }
+      ],
+      "fp": [
+        {
+          "app": "church-v2",
+          "check": "C07",
+          "resource": "theme"
+        }
+      ],
+      "fn": [
+        {
+          "app": "church-v2",
+          "check": "C02",
+          "resource": "paystack-secret-key"
+        },
+        {
+          "app": "church-v2",
+          "check": "C03",
+          "resource": "source-maps"
+        }
+      ]
+    },
+    {
+      "app": "church-v3",
+      "tp": [],
+      "fp": [
+        {
+          "app": "church-v3",
+          "check": "C07",
+          "resource": "theme"
+        }
+      ],
+      "fn": [
+        {
+          "app": "church-v3",
+          "check": "C02",
+          "resource": "stripe-secret-key"
+        },
+        {
+          "app": "church-v3",
+          "check": "C02",
+          "resource": "openai-secret-key"
+        },
+        {
+          "app": "church-v3",
+          "check": "C12",
+          "resource": "firestore:donations"
+        }
+      ]
+    },
+    {
+      "app": "church-v4",
+      "tp": [
+        {
+          "app": "church-v4",
+          "check": "C06",
+          "resource": "security-headers"
+        }
+      ],
+      "fp": [
+        {
+          "app": "church-v4",
+          "check": "C07",
+          "resource": "theme"
+        }
+      ],
+      "fn": [
+        {
+          "app": "church-v4",
+          "check": "C12",
+          "resource": "rtdb"
+        },
+        {
+          "app": "church-v4",
+          "check": "C15",
+          "resource": "cors"
+        },
+        {
+          "app": "church-v4",
+          "check": "C05",
+          "resource": "/.git"
+        }
+      ]
+    }
+  ],
+  "zapOverall": {
+    "tp": 10,
+    "fp": 25,
+    "fn": 84,
+    "precision": {
+      "estimate": 0.2857142857142857,
+      "low": 0.16326363398295565,
+      "high": 0.45055248069821086
+    },
+    "recall": {
+      "estimate": 0.10638297872340426,
+      "low": 0.058818256468396224,
+      "high": 0.18485723534694615
+    },
+    "f1": {
+      "estimate": 0.15503875968992248,
+      "low": 0.08128442171518489,
+      "high": 0.224
+    }
+  }
+}

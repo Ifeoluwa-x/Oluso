@@ -1,0 +1,28 @@
+{
+  "name": "@oluso/api",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "main": "src/index.ts",
+  "scripts": {
+    "start": "node src/server.ts",
+    "migrate": "node src/migrate.ts"
+  },
+  "dependencies": {
+    "@hono/node-server": "^2.1.11",
+    "@oluso/catalogue": "*",
+    "@oluso/db": "*",
+    "@oluso/reporting": "*",
+    "@oluso/scope-guard": "*",
+    "bullmq": "^6.7.10",
+    "drizzle-orm": "^0.45.4",
+    "hono": "^4.13.22",
+    "ioredis": "^6.1.0",
+    "pg": "^8.23.1",
+    "zod": "^3.25.76",
+    "@oluso/testbed": "*"
+  },
+  "devDependencies": {
+    "@oluso/worker": "*"
+  }
+}

@@ -1,0 +1,44 @@
+services:
+  postgres:
+    image: postgres:16
+    environment:
+      POSTGRES_PASSWORD: postgres
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+
+  redis:
+    image: redis:7
+    ports:
+      - "6379:6379"
+
+  api:
+    build: { context: ., dockerfile: deploy/api.Dockerfile }
+    profiles: ["full"]
+    env_file: .env
+    environment:
+      DATABASE_URL: postgres://postgres:postgres@postgres:5432/postgres
+      REDIS_URL: redis://redis:6379
+    depends_on: [postgres, redis]
+    ports:
+      - "4000:4000"
+
+  worker:
+    build: { context: ., dockerfile: deploy/worker.Dockerfile }
+    profiles: ["full"]
+    env_file: .env
+    environment:
+      DATABASE_URL: postgres://postgres:postgres@postgres:5432/postgres
+      REDIS_URL: redis://redis:6379
+    depends_on: [postgres, redis]
+
+  web:
+    build: { context: ., dockerfile: deploy/web.Dockerfile, args: { API_URL: "http://api:4000" } }
+    profiles: ["full"]
+    environment:
+      API_URL: http://api:4000
+    depends_on: [api]
+    ports:
+      - "3000:3000"
+
+volumes:
+  pgdata:

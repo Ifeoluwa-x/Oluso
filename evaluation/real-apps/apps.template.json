@@ -1,0 +1,20 @@
+[
+  {
+    "appId": "claude-salon",
+    "builder": "claude",
+    "url": "https://salon.yourdomain.com/",
+    "domain": "salon.yourdomain.com",
+    "verificationToken": "oluso-put-the-token-you-served-at-/.well-known/oluso-verify.txt",
+    "accounts": [
+      { "email": "test-a@yourdomain.com", "password": "account-a-password" },
+      { "email": "test-b@yourdomain.com", "password": "account-b-password" }
+    ]
+  },
+  {
+    "appId": "lovable-shop",
+    "builder": "lovable",
+    "url": "https://shop-yourname.lovable.app/",
+    "domain": "shop-yourname.lovable.app",
+    "verificationToken": "oluso-put-the-token-you-served-at-/.well-known/oluso-verify.txt"
+  }
+]

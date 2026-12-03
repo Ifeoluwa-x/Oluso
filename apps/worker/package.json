@@ -1,0 +1,21 @@
+{
+  "name": "@oluso/worker",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "main": "src/index.ts",
+  "scripts": {
+    "start": "node src/worker.ts"
+  },
+  "dependencies": {
+    "@oluso/db": "*",
+    "@oluso/reporting": "*",
+    "@oluso/scanner": "*",
+    "@oluso/scope-guard": "*",
+    "@oluso/testbed": "*",
+    "bullmq": "^6.7.10",
+    "drizzle-orm": "^0.45.4",
+    "ioredis": "^6.1.0",
+    "pg": "^8.23.1"
+  }
+}
